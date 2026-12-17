@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { isEnglishPath } from "@/lib/i18n";
-import { Linkedin, UserPlus } from "lucide-react";
+import { FileText, Linkedin, UserPlus } from "lucide-react";
 import { SITE } from "@/lib/site";
 import { GoogleRating } from "@/components/ui/GoogleRating";
 
@@ -108,6 +108,17 @@ export function Footer() {
               <UserPlus className="h-4 w-4" aria-hidden />
               {en ? "Add to my contacts" : "Ajouter à mes contacts"}
             </a>
+            {!en && (
+              <a
+                href="/presentation-cabinet-vitali.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-flex items-center gap-2 hover:text-gold"
+              >
+                <FileText className="h-4 w-4" aria-hidden />
+                Présentation du cabinet (PDF)
+              </a>
+            )}
           </address>
         </div>
         <div>
