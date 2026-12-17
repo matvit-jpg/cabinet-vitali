@@ -4,6 +4,7 @@ import { Hero } from "@/components/sections/Hero";
 import { CredentialsStrip } from "@/components/sections/CredentialsStrip";
 import { DecideursLogo } from "@/components/sections/DecideursLogo";
 import { ExpertiseGrid } from "@/components/sections/ExpertiseGrid";
+import { PresentationBanner } from "@/components/sections/PresentationBanner";
 
 const homeTitle =
   "Expert immobilier et expert judiciaire à Marseille | Cabinet Vitali";
@@ -25,6 +26,7 @@ export default function HomePage() {
       <Hero />
 
       <ExpertiseGrid />
+      <PresentationBanner />
       <CredentialsStrip />
       <DecideursLogo />
     </>
