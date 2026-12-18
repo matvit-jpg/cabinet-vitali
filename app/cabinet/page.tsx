@@ -32,7 +32,7 @@ export default function CabinetPage() {
           <div>
             <Breadcrumb items={[{ label: "Accueil", href: "/" }, { label: "Le Cabinet" }]} />
             <p className="mt-8 font-sans text-xs font-semibold uppercase tracking-[0.24em] text-gold-dark">
-              Expertise immobilière · Marseille · Aix-en-Provence
+              Expertise immobilière
             </p>
             <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-navy md:text-6xl lg:text-7xl">Le Cabinet</h1>
             <p className="mt-6 max-w-2xl text-left font-sans text-base font-light leading-relaxed text-navy/75 md:text-xl">
