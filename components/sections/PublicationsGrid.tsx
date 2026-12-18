@@ -68,7 +68,6 @@ export function PublicationsGrid({ lang = "fr" }: { lang?: "fr" | "en" }) {
                 }`}
               >
                 {f.label}
-                <span className={`ml-2 ${filter === f.id ? "text-gold" : "text-navy/40"}`}>{f.count}</span>
               </button>
             ))}
           </div>
