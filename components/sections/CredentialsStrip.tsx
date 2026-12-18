@@ -1,14 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const items = [
-  { name: "CNEJI", logo: "/images/cneji.jpg" },
-  { name: "EEFIC", logo: "/images/eefic.png" },
-  { name: "CECAAM", logo: "/images/cecaam.png" },
-  { name: "Confédération des experts fonciers", logo: "/images/cnefaf.jpg" },
-  { name: "CNEFAF", logo: "/images/cnefaf-logo.png" },
-  { name: "REV — TEGoVA", logo: "/images/rev.png" },
-  { name: "CFEI", logo: "/images/cfei.jpeg" },
+type Item = { name: string; full?: string; url?: string; logo: string };
+
+const items: Item[] = [
+  { name: "CNEJI", url: "https://www.cneji.fr", logo: "/images/cneji.jpg" },
+  { name: "EEFIC", url: "https://eefic.eu/accueil", logo: "/images/eefic.png" },
+  { name: "CECAAM", full: "Compagnie des experts près la cour administrative d'appel de Marseille (CECAAM)", url: "https://www.cecaam.expert", logo: "/images/cecaam.png" },
+  { name: "Confédération des experts fonciers", full: "Confédération des experts fonciers (CEF)", url: "https://www.experts-fonciers.com", logo: "/images/cnefaf.jpg" },
+  { name: "CNEFAF", full: "Conseil national de l'expertise foncière, agricole et forestière (CNEFAF)", url: "https://www.cnefaf.fr", logo: "/images/cnefaf-logo.png" },
+  { name: "REV — TEGoVA", url: "https://www.tegova.org", logo: "/images/rev.png" },
+  { name: "CFEI", url: "https://www.cfei.fr", logo: "/images/cfei.jpeg" },
 ];
 
 /** Bandeau sobre des compagnies et certifications (accueil). */
@@ -24,9 +26,15 @@ export function CredentialsStrip() {
             <li
               key={i.name}
               className="relative h-16 w-28 rounded-sm border border-grey-light bg-white p-2 md:h-20 md:w-36"
-              title={i.name}
+              title={i.full ?? i.name}
             >
-              <Image src={i.logo} alt={i.name} fill sizes="144px" className="object-contain p-2" />
+              {i.url ? (
+                <a href={i.url} target="_blank" rel="noopener noreferrer" aria-label={i.full ?? i.name} className="block h-full w-full">
+                  <Image src={i.logo} alt={i.full ?? i.name} fill sizes="144px" className="object-contain p-2" />
+                </a>
+              ) : (
+                <Image src={i.logo} alt={i.full ?? i.name} fill sizes="144px" className="object-contain p-2" />
+              )}
             </li>
           ))}
         </ul>
