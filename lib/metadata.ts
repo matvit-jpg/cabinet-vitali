@@ -94,6 +94,7 @@ export function jsonLdProfessionalService() {
           },
         ],
         areaServed: [
+          { "@type": "AdministrativeArea", name: "Provence-Alpes-Côte d'Azur" },
           { "@type": "City", name: "Marseille" },
           { "@type": "City", name: "Aix-en-Provence" },
           { "@type": "City", name: "Aubagne" },
@@ -136,7 +137,7 @@ export function jsonLdProfessionalService() {
           {
             "@type": "EducationalOccupationalCredential",
             name: "Expert foncier et agricole",
-            recognizedBy: { "@type": "Organization", name: "Conseil national de l'expertise foncière, agricole et forestière (CNEFAF)" },
+            recognizedBy: { "@type": "Organization", name: "Conseil national de l'expertise foncière, agricole et forestière (CNEFAF)", url: "https://www.cnefaf.fr" },
           },
         ],
         memberOf: [
@@ -150,10 +151,11 @@ export function jsonLdProfessionalService() {
               url: "https://eefic.eu",
             },
           },
+          { "@type": "OrganizationRole", roleName: "Formateur", memberOf: { "@type": "Organization", name: "Centre de formation et de perfectionnement à l'expertise immobilière (CFEI)", url: "https://www.cfei.fr" } },
           { "@type": "Organization", name: "Compagnie nationale des experts de justice immobiliers (CNEJI)", url: "https://www.cneji.fr" },
           { "@type": "Organization", name: "Compagnie des experts près la cour administrative d'appel de Marseille (CECAAM)", url: "https://www.cecaam.expert" },
           { "@type": "Organization", name: "Confédération des experts fonciers (CEF)", url: "https://www.experts-fonciers.com" },
-          { "@type": "Organization", name: "Conseil national de l'expertise foncière, agricole et forestière (CNEFAF)" },
+          { "@type": "Organization", name: "Conseil national de l'expertise foncière, agricole et forestière (CNEFAF)", url: "https://www.cnefaf.fr" },
         ],
         knowsAbout: [
           "Expertise judiciaire immobilière",
