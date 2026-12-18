@@ -31,14 +31,14 @@ export function ExpertiseGrid() {
           <Button href="/expertises" variant="secondary">
             Voir toutes nos expertises
           </Button>
-          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-sm border border-navy/15 bg-ivory px-6 py-3">
-            <span className="font-display text-base font-semibold text-navy">Présentation du cabinet</span>
-            <a href="/presentation-cabinet-vitali.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-sans text-xs font-medium uppercase tracking-wider text-navy transition-colors hover:text-gold-dark">
-              <Eye className="h-3.5 w-3.5" aria-hidden />
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
+            <span className="font-display text-lg font-semibold text-navy">Présentation du cabinet</span>
+            <a href="/presentation-cabinet-vitali.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-sm px-6 py-3 font-sans text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold disabled:pointer-events-none disabled:opacity-50 border border-navy bg-transparent text-navy hover:bg-navy hover:text-ivory">
+              <Eye className="h-4 w-4" aria-hidden />
               Consulter
             </a>
-            <a href="/presentation-cabinet-vitali.pdf" download className="inline-flex items-center gap-1.5 font-sans text-xs font-medium uppercase tracking-wider text-navy transition-colors hover:text-gold-dark">
-              <Download className="h-3.5 w-3.5" aria-hidden />
+            <a href="/presentation-cabinet-vitali.pdf" download className="inline-flex items-center justify-center gap-2 rounded-sm px-6 py-3 font-sans text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold disabled:pointer-events-none disabled:opacity-50 border border-navy bg-transparent text-navy hover:bg-navy hover:text-ivory">
+              <Download className="h-4 w-4" aria-hidden />
               Télécharger
             </a>
           </div>
