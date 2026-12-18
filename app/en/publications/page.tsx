@@ -1,6 +1,7 @@
 import { createMetadata } from "@/lib/metadata";
 import { languageAlternates } from "@/lib/i18n";
 import { PublicationsGrid } from "@/components/sections/PublicationsGrid";
+import { PublicationsJsonLd } from '@/components/seo/PublicationsJsonLd';
 import { PageHeader } from "@/components/layout/PageHeader";
 
 const base = createMetadata({
@@ -27,6 +28,7 @@ export default function PublicationsPageEn() {
           { k: "Conferences", v: "RNBC, Paris Bar, CECAAM" },
         ]}
       />
+      <PublicationsJsonLd lang='en' />
       <PublicationsGrid lang="en" />
     </>
   );

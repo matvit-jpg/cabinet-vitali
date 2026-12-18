@@ -2,6 +2,7 @@ import { createMetadata } from "@/lib/metadata";
 import { languageAlternates } from "@/lib/i18n";
 import { PublicationsGrid } from "@/components/sections/PublicationsGrid";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
+import { PublicationsJsonLd } from '@/components/seo/PublicationsJsonLd';
 import { PageHeader } from "@/components/layout/PageHeader";
 
 export const metadata = createMetadata({
@@ -26,6 +27,7 @@ export default function PublicationsPage() {
           { k: "Colloques", v: "RNBC, barreau de Paris, CECAAM" },
         ]}
       />
+      <PublicationsJsonLd />
       <PublicationsGrid />
     </>
   );
