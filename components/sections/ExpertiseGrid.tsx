@@ -1,3 +1,4 @@
+import { Download, Eye } from "lucide-react";
 import { StaggerList } from "@/components/motion/Stagger";
 import { expertises } from "@/lib/expertises";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
@@ -26,10 +27,21 @@ export function ExpertiseGrid() {
             return <ExpertiseListCard key={e.slug} {...e} />;
           })}
         </StaggerList>
-        <div className="mt-14 flex justify-center">
+        <div className="mt-14 flex flex-col items-center gap-6 md:flex-row md:justify-between">
           <Button href="/expertises" variant="secondary">
             Voir toutes nos expertises
           </Button>
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-sm border border-navy/15 bg-ivory px-6 py-3">
+            <span className="font-display text-base font-semibold text-navy">Présentation du cabinet</span>
+            <a href="/presentation-cabinet-vitali.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-sans text-xs font-medium uppercase tracking-wider text-navy transition-colors hover:text-gold-dark">
+              <Eye className="h-3.5 w-3.5" aria-hidden />
+              Consulter
+            </a>
+            <a href="/presentation-cabinet-vitali.pdf" download className="inline-flex items-center gap-1.5 font-sans text-xs font-medium uppercase tracking-wider text-navy transition-colors hover:text-gold-dark">
+              <Download className="h-3.5 w-3.5" aria-hidden />
+              Télécharger
+            </a>
+          </div>
         </div>
       </div>
     </SectionWrapper>
