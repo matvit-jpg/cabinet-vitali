@@ -34,12 +34,12 @@ export function Hero() {
           fill
           priority
           quality={70}
-          className="object-cover object-center saturate-[0.55]"
+          className="object-cover object-center saturate-[0.75]"
           sizes="100vw"
         />
       </motion.div>
-      <div className="absolute inset-0 bg-navy/70 mix-blend-multiply" aria-hidden />
-      <div className="absolute inset-0 bg-navy/30" aria-hidden />
+      <div className="absolute inset-0 bg-navy/50 mix-blend-multiply" aria-hidden />
+      <div className="absolute inset-0 bg-navy/20" aria-hidden />
       {/* Logo sur hero — mobile uniquement, hors du stacking context z-10 pour que le blend fonctionne */}
       <div className="md:hidden absolute top-16 left-1/2 -translate-x-1/2 z-20">
         <Image
@@ -51,13 +51,21 @@ export function Hero() {
         />
       </div>
 
-      <div className="relative z-10 flex min-h-[70vh] flex-col items-center justify-center px-4 pb-20 pt-40 text-center md:pt-36">
+      <div className="relative z-10 flex min-h-[70vh] flex-col items-center justify-center px-4 pb-20 pt-40 text-center md:pt-12">
         <AnimatedText>
           <AnimatedLine>
-            <p className="mb-4 text-center font-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-light md:text-sm md:tracking-[0.22em]">
+            <Image
+              src="/images/logo-ivory.png"
+              alt="Cabinet Vitali Expertises"
+              width={340}
+              height={152}
+              priority
+              className="mx-auto mb-8 hidden md:block"
+            />
+            <p className="mb-4 text-center font-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-light md:text-base md:tracking-[0.22em]">
               Serge Vitali · Cour d&apos;appel d&apos;Aix-en-Provence
             </p>
-            <h1 className="mx-auto max-w-4xl font-display text-3xl font-semibold leading-tight tracking-tight text-ivory text-balance !text-center md:text-5xl">
+            <h1 className="mx-auto max-w-6xl font-sans text-2xl font-normal uppercase leading-snug tracking-[0.14em] text-ivory text-balance !text-center md:text-3xl">
               Expert de justice immobilier
             </h1>
           </AnimatedLine>

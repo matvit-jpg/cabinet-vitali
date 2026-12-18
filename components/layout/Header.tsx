@@ -65,7 +65,7 @@ export function Header() {
             <button type="button" className="rounded-sm p-2 text-navy hover:bg-grey-light lg:hidden" onClick={() => setMenuOpen(true)} aria-label="Ouvrir le menu de navigation" aria-expanded={menuOpen}>
               <Menu className="h-6 w-6" />
             </button>
-            <Link href={home} aria-label={`${SITE.cabinetFull} — ${en ? "Home" : "Accueil"}`} className="hidden lg:block">
+            <Link href={home} aria-label={`${SITE.cabinetFull} — ${en ? "Home" : "Accueil"}`} className={`hidden lg:block ${pathname === home && !scrolled ? "lg:!hidden" : ""}`}>
               <Image
                 src="/images/logo-navy.png"
                 alt={SITE.cabinetFull}
@@ -75,10 +75,20 @@ export function Header() {
                 priority
               />
             </Link>
+            {pathname === home && !scrolled && (
+              <Image
+                src="/images/monogramme-cv.png"
+                alt=""
+                width={440}
+                height={258}
+                aria-hidden
+                className="hidden h-auto w-[84px] lg:block"
+              />
+            )}
           </div>
 
           {/* Centre — Navigation desktop uniquement */}
-          <nav className="hidden items-center justify-center gap-7 whitespace-nowrap lg:flex xl:gap-10" aria-label="Navigation principale">
+          <nav className="hidden items-center justify-center justify-self-center gap-7 whitespace-nowrap border border-gold/60 px-8 py-2.5 lg:flex xl:gap-12 xl:px-28" aria-label="Navigation principale">
             {navLinks.map((l) => {
               if (l.dropdown) {
                 const isActive = l.dropdown.some(d => pathname.startsWith(d.href));

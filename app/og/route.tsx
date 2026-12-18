@@ -34,7 +34,7 @@ export async function GET() {
           style={{
             marginTop: 24,
             fontSize: 28,
-            color: "#C9A84C",
+            color: "#C4A82F",
             fontFamily: "system-ui, sans-serif",
           }}
         >

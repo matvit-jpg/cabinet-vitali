@@ -14,7 +14,7 @@ export function DecideursLogo() {
       <div className="absolute inset-0 bg-navy/70" />
       <div
         className="absolute inset-0 mix-blend-soft-light"
-        style={{ background: "linear-gradient(to top, rgba(201,168,76,0.55), rgba(226,201,126,0.35) 60%, rgba(226,201,126,0.25))" }}
+        style={{ background: "linear-gradient(to top, rgba(196,168,47,0.55), rgba(222,203,114,0.35) 60%, rgba(222,203,114,0.25))" }}
         aria-hidden
       />
 
