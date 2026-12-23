@@ -91,22 +91,23 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
 
   "parts-de-societes": {
     seoTitle:
-      "Évaluation de parts de SCI et sociétés immobilières",
+      "Évaluation de titres de sociétés immobilières, SCI, holding",
     seoDescription:
-      "Évaluation de parts de SCI et de sociétés à prépondérance immobilière : actif net réévalué, fiscalité latente, décotes. Expert près la Cour d'appel d'Aix.",
+      "Évaluation de titres de sociétés à prépondérance immobilière (SCI, sociétés commerciales, holdings) : actif net réévalué, rentabilité, décotes. Expert près la Cour d'appel d'Aix.",
     sections: [
       {
         heading: "Une compétence distincte de l'évaluation de l'immeuble",
         paragraphs: [
-          "La valeur des parts d'une société civile immobilière ou d'une société à prépondérance immobilière ne se confond pas avec celle des immeubles qu'elle détient. Serge Vitali est inscrit dans la rubrique de la nomenclature des experts de justice consacrée aux droits sociaux à prépondérance immobilière, ce qui l'habilite à évaluer les parts elles-mêmes, et non seulement le patrimoine sous-jacent.",
+          "La valeur des titres d'une société à prépondérance immobilière, qu'il s'agisse d'une société civile, d'une société commerciale ou d'une holding, ne se confond pas avec celle des immeubles qu'elle détient. Serge Vitali est inscrit dans la rubrique de la nomenclature des experts de justice consacrée aux droits sociaux à prépondérance immobilière, ce qui l'habilite à évaluer les parts elles-mêmes, et non seulement le patrimoine sous-jacent.",
           "Ces évaluations interviennent lors de cessions, de partages, de successions et de donations, de retraits ou d'exclusions d'associés, et, en cas de cession ou de rachat de droits sociaux prévus par la loi ou les statuts, lorsque le prix est fixé à dire d'expert (article 1843-4 du Code civil).",
         ],
       },
       {
-        heading: "Méthode : actif net réévalué et ajustements",
+        heading: "Méthode : de l'immeuble aux titres",
         paragraphs: [
-          "La méthode de référence est celle de l'actif net réévalué : chaque immeuble est estimé à sa valeur vénale à la date d'évaluation, puis l'actif est corrigé des dettes, des comptes courants d'associés et des autres éléments du passif. Pour les sociétés soumises à l'impôt sur les sociétés, la fiscalité latente attachée aux plus-values est prise en compte selon des modalités exposées et justifiées dans le rapport.",
-          "La valeur obtenue peut enfin faire l'objet de décotes motivées, notamment pour défaut de liquidité des parts, clauses d'agrément ou position minoritaire, dont le taux est apprécié au regard des caractéristiques propres de la société et de la jurisprudence.",
+          "L'actif net réévalué constitue le point de départ : chaque immeuble est estimé à sa valeur vénale à la date d'évaluation, puis l'actif est corrigé des dettes, des comptes courants d'associés et des autres éléments du passif. Les revenus de la société sont ensuite examinés. Lorsqu'ils sont représentatifs, une valeur de rentabilité est déterminée et combinée à la valeur patrimoniale, selon une pondération motivée au regard de la société et de la fraction du capital évaluée.",
+          "La prise en compte de la fiscalité latente est discutée : écartée par le guide de l'évaluation de la DGFiP de juin 2026 pour les sociétés détenant des immeubles de rendement, elle est admise dans son principe par le Conseil d'État lorsqu'une pratique de marché est justifiée. Le rapport la présente distinctement et en motive le traitement.",
+          "La valeur obtenue peut enfin faire l'objet de décotes, notamment pour défaut de liquidité des titres, clause d'agrément ou position minoritaire. Aucune n'est de droit : leur principe et leur taux sont motivés au regard de la société et de la jurisprudence, en vérifiant qu'un même facteur n'est pas compté deux fois, sur l'immeuble puis sur les titres.",
         ],
       },
       {

@@ -115,14 +115,56 @@ export const faqBySlug: Record<string, FaqItem[]> = {
         "Dans le partage, les biens sont estimés à la date de la jouissance divise, la plus proche possible du partage, le juge pouvant toutefois retenir une date plus ancienne (article 829 du code civil). Sauf stipulation contraire, le rapport d'une donation s'apprécie à l'époque du partage, d'après l'état du bien à l'époque de la donation (article 860). Le calcul de la réserve héréditaire retient l'état du bien à la donation et sa valeur à l'ouverture de la succession (article 922). Des règles particulières s'appliquent notamment en cas de vente du bien ou de donation-partage.",
     },
     {
-      question: "Comment évaluer des parts de société civile immobilière ?",
+      question: "Comment évaluer les titres d'une société qui détient des immeubles ?",
       answer:
-        "La valeur des parts ne se confond pas avec celle de l'immeuble. Elle tient compte de l'actif réévalué, du passif, des comptes courants d'associés et, selon les statuts et la situation de l'associé, de la moindre liquidité des titres. Toute décote doit être motivée.",
+        "La valeur des titres ne se confond pas avec celle de l'immeuble, que la société soit une SCI, une société commerciale ou une holding. Elle tient compte de l'actif réévalué, du passif, des comptes courants d'associés et, lorsqu'ils sont représentatifs, des revenus de la société. Toute décote doit être motivée.",
     },
     {
       question: "Où le cabinet intervient-il ?",
       answer:
         "Le cabinet Vitali, établi à Marseille et Aubagne, intervient principalement en Provence-Alpes-Côte d'Azur, notamment à Aix-en-Provence. Serge Vitali est expert près la Cour d'appel d'Aix-en-Provence et inscrit au tableau des experts de la Cour administrative d'appel de Marseille.",
+    },
+  ],
+  "parts-de-societes": [
+    {
+      question: "Qu'est-ce qu'une société à prépondérance immobilière ?",
+      answer:
+        "C'est une société dont l'actif est principalement composé d'immeubles ou de droits immobiliers, détenus directement ou par l'intermédiaire d'autres sociétés. La notion ne se limite pas à la SCI : une SARL, une SAS, une société anonyme ou une holding peuvent en relever. Il n'existe pas de définition fiscale unique. Les droits d'enregistrement, les plus-values ou la taxe de 3 % ont chacun leurs critères, le plus souvent autour d'un seuil de 50 %.",
+    },
+    {
+      question: "Pourquoi l'expertise est-elle déterminante pour la qualification ?",
+      answer:
+        "La prépondérance résulte d'un rapport entre la valeur vénale des actifs immobiliers et celle de l'actif total. Lorsque ce rapport est proche du seuil, quelques points d'écart peuvent changer le régime applicable. L'expert établit la valeur et signale cette proximité. La qualification fiscale relève du conseil de la société.",
+    },
+    {
+      question: "Comment les titres de ces sociétés sont-ils évalués ?",
+      answer:
+        "La société est d'abord qualifiée : société sans revenus, société de rendement, holding immobilière ou société d'exploitation propriétaire de ses murs. Les immeubles sont ensuite estimés à leur valeur vénale, puis l'actif net est réévalué après déduction des dettes et des comptes courants d'associés. Lorsque les revenus sont représentatifs, une valeur de rentabilité est calculée et combinée à cette valeur patrimoniale. La pondération tient compte de la fraction du capital évaluée et doit être motivée.",
+    },
+    {
+      question: "Une holding immobilière s'évalue-t-elle comme une SCI ?",
+      answer:
+        "La holding ajoute un niveau entre l'associé et l'immeuble, ce qui peut justifier une décote. Celle-ci n'est pas automatique. Elle dépend notamment du nombre de participations, de l'importance de la trésorerie et de la méthode retenue, qui peut déjà traduire cette contrainte.",
+    },
+    {
+      question: "Quelles décotes peuvent être appliquées ?",
+      answer:
+        "Aucune décote n'est de droit : celui qui l'invoque doit en démontrer le principe et le montant. Le défaut de liquidité des titres, une clause d'agrément ou l'absence de contrôle peuvent en justifier une. Un même facteur ne doit pas être compté deux fois, sur l'immeuble puis sur les titres.",
+    },
+    {
+      question: "La fiscalité latente peut-elle être déduite ?",
+      answer:
+        "La question est discutée. Le guide de l'évaluation publié par la DGFiP en juin 2026 l'écarte pour les sociétés détenant des immeubles de rendement. Le Conseil d'État l'admet dans son principe lorsqu'une pratique de marché est justifiée (CE, 26 février 2016, n° 382364, Klépierre). Le rapport doit donc la présenter distinctement, la chiffrer et la motiver.",
+    },
+    {
+      question: "Comment est fixée la valeur des titres en cas de désaccord entre associés ?",
+      answer:
+        "Lorsque la loi ou les statuts prévoient la cession ou le rachat des titres, l'article 1843-4 du code civil permet de recourir à un expert, désigné par les parties ou, à défaut d'accord, en justice. Il applique les règles de valorisation prévues par les statuts ou par une convention entre les parties. Dans les sociétés civiles, l'associé qui se retire a droit au remboursement de ses droits (article 1869). Sauf clause contraire, leur valeur est appréciée à la date la plus proche de ce remboursement (Cass. com., 9 novembre 2022, n° 20-20.830).",
+    },
+    {
+      question: "Quelle forme doit prendre la cession des titres depuis 2026 ?",
+      answer:
+        "La cession de titres d'une société à prépondérance immobilière, au sens de l'article 726 du code général des impôts, doit être constatée par acte authentique, par acte contresigné par avocat ou, dans certains cas, par acte rédigé par un expert-comptable. Cette règle est prévue à peine de nullité par l'article 1865-1 du code civil et s'applique aux cessions conclues à compter du 27 juin 2026.",
     },
   ],
 };

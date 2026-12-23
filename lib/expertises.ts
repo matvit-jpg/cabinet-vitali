@@ -86,9 +86,9 @@ export const expertises: Expertise[] = [
     title: "Sociétés à prépondérance immobilière",
     icon: "Building2",
     shortDescription:
-      "Évaluation des parts de sociétés civiles immobilières et de sociétés à prépondérance immobilière.",
+      "Évaluation des titres de sociétés à prépondérance immobilière : sociétés civiles, sociétés commerciales et holdings.",
     fullDescription:
-      "La valeur des parts d'une société à prépondérance immobilière ne se réduit pas à celle de ses immeubles. Le cabinet évalue les droits sociaux eux-mêmes, en partant de la valeur vénale du patrimoine et en tenant compte du passif, de la fiscalité latente et des décotes justifiées.",
+      "La valeur des parts d'une société à prépondérance immobilière ne se réduit pas à celle de ses immeubles. Le cabinet évalue les droits sociaux eux-mêmes, en partant de la valeur vénale du patrimoine et en tenant compte du passif, des revenus de la société et des décotes justifiées.",
     useCases: [
       "Cession de parts",
       "Succession et donation de parts",
