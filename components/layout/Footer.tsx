@@ -13,6 +13,7 @@ const nav = [
   { href: "/expertises", label: "Expertises" },
   { href: "/expertise-judiciaire", label: "Expertise judiciaire" },
   { href: "/publications", label: "Publications" },
+  { href: "/outils/loyer-plafonne", label: "Calcul du loyer plafonné" },
   { href: "/contact", label: "Contact" },
 ];
 

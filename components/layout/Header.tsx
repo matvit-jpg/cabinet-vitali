@@ -21,6 +21,7 @@ const links = [
       { href: "/expertise-judiciaire", label: "Expertise judiciaire" },
       { href: "/ingenierie", label: "Ingénierie immobilière" },
       { href: "/arbitrage", label: "Arbitrage" },
+      { href: "/outils/loyer-plafonne", label: "Calcul du loyer plafonné" },
     ],
   },
   { href: "/publications", label: "Publications" },

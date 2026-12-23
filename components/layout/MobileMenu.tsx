@@ -15,6 +15,7 @@ const expertises = [
   { href: "/expertise-judiciaire", label: "Expertise judiciaire" },
   { href: "/ingenierie", label: "Ingénierie immobilière" },
   { href: "/arbitrage", label: "Arbitrage" },
+  { href: "/outils/loyer-plafonne", label: "Calcul du loyer plafonné" },
 ];
 
 export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {

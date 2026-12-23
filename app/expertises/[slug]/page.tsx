@@ -82,6 +82,22 @@ export default function ExpertiseDetailPage({
                     <p key={i}>{p}</p>
                   ))}
                 </div>
+                {expertise.slug === "valeurs-locatives" && sec.heading.startsWith("Plafonnement") && (
+                  <div className="mt-6 flex flex-col gap-4 rounded-sm border border-gold/30 bg-ivory p-6 sm:flex-row sm:items-center sm:justify-between">
+                    <div>
+                      <p className="font-display text-xl font-semibold text-navy">Calculer le loyer plafonné</p>
+                      <p className="mt-1 font-sans text-sm font-light text-grey-mid">
+                        Plafond du loyer renouvelé d&apos;après les indices ILC et ILAT de l&apos;INSEE.
+                      </p>
+                    </div>
+                    <Link
+                      href="/outils/loyer-plafonne"
+                      className="shrink-0 font-sans text-sm font-medium text-navy underline decoration-gold underline-offset-4 hover:text-gold"
+                    >
+                      Ouvrir le calculateur
+                    </Link>
+                  </div>
+                )}
               </div>
             ))}
 
