@@ -5,7 +5,7 @@ const BASE = 'https://www.cabinetvitali.fr';
 const author = {
   '@type': 'Person',
   name: 'Serge Vitali',
-  jobTitle: 'Expert de justice en évaluation immobilière',
+  jobTitle: "Expert près la Cour d'appel d'Aix-en-Provence et la Cour administrative d'appel de Marseille",
   url: BASE,
 };
 
@@ -22,9 +22,7 @@ export function PublicationsJsonLd({ lang = 'fr' }: { lang?: 'fr' | 'en' }) {
       inLanguage: 'fr',
       author: [
         author,
-        ...(p.title.startsWith('Réflexions')
-          ? [{ '@type': 'Person', name: 'Philippe Favre-Réguillon' }]
-          : []),
+        ...(p.coAuthors ?? []).map((name) => ({ '@type': 'Person', name })),
       ],
       isPartOf: { '@type': 'Periodical', name: en ? p.en.source : p.source },
       ...(p.reference ? { citation: p.reference } : {}),

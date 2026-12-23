@@ -4,6 +4,8 @@ export type PublicationEntry = {
   source: string;
   title: string;
   reference?: string;
+  /** Coauteurs (données structurées). */
+  coAuthors?: string[];
   /** Visuel cliquable (photo, affiche). */
   image?: string;
   /** Pastille sobre à la place d'un visuel (ex. couverture de revue). */
@@ -22,6 +24,44 @@ const AJDI_EN = "Actualité juridique Droit immobilier (Dalloz), French property
 export const publications: PublicationEntry[] = [
   {
     kind: "publication",
+    iso: "2026-12-02",
+    date: "Décembre 2026",
+    source: "Actualité juridique Droit immobilier, spécial baux commerciaux (Lefebvre Dalloz)",
+    title: "Immobilier sociétaire : ce que les réformes fiscales de 2026 changent à l'évaluation",
+    summary:
+      "Première de deux études coécrites avec Laurent Roustouil, avocat fiscaliste. Elle présente les réformes de 2026 touchant l'immobilier détenu en société (taxe sur les biens somptuaires, cessions de titres, taxe de 3 %, pacte Dutreil), puis confronte la jurisprudence sur la valeur des titres de sociétés à prépondérance immobilière au guide de l'évaluation de la DGFiP de juin 2026.",
+    reference: "AJDI 2026, n° 12, cahier 2, p. 938",
+    coAuthors: ["Laurent Roustouil"],
+    image: "/images/ajdi-2026-12.jpg",
+    en: {
+      date: "December 2026",
+      source: `${AJDI_EN}, commercial leases issue`,
+      title: "Real estate held through companies: what the 2026 tax reforms change in valuation",
+      summary:
+        "First of two studies co-written with Laurent Roustouil, tax lawyer. It presents the 2026 reforms affecting property held through companies (tax on luxury assets, share transfers, 3% tax, Dutreil pact), then compares case law on the value of shares in predominantly real estate companies with the French tax authority's valuation guide of June 2026.",
+    },
+  },
+  {
+    kind: "publication",
+    iso: "2026-12-01",
+    date: "Décembre 2026",
+    source: "Actualité juridique Droit immobilier, spécial baux commerciaux (Lefebvre Dalloz)",
+    title: "L'évaluation des sociétés immobilières en 2026 : méthodes pour sécuriser l'expertise",
+    summary:
+      "Seconde étude coécrite avec Laurent Roustouil, à visée pratique. Elle traite de la valeur locative de marché devenue critère de qualification fiscale, propose dix diligences pour sécuriser le rapport d'expertise et une méthode en neuf étapes pour évaluer les titres, de l'immeuble jusqu'aux parts, illustrée par un exemple chiffré.",
+    reference: "AJDI 2026, n° 12, cahier 2, p. 946",
+    coAuthors: ["Laurent Roustouil"],
+    image: "/images/ajdi-2026-12.jpg",
+    en: {
+      date: "December 2026",
+      source: `${AJDI_EN}, commercial leases issue`,
+      title: "Valuing real estate companies in 2026: methods for a robust expert report",
+      summary:
+        "Second study co-written with Laurent Roustouil, with a practical focus. It covers market rental value as a criterion for tax classification, proposes ten checks to make the expert report more robust, and sets out a nine-step method for valuing shares, from the building to the securities, with a worked example.",
+    },
+  },
+  {
+    kind: "publication",
     iso: "2025-11-30",
     date: "Novembre 2025",
     source: "Actualité juridique Droit immobilier (Lefebvre Dalloz)",
@@ -29,6 +69,7 @@ export const publications: PublicationEntry[] = [
     summary:
       "Contribution, coécrite avec Philippe Favre-Réguillon, au dossier « Les nouveaux visages de l'expert judiciaire après le décret du 18 juillet 2025 ». Elle analyse la place de l'expert dans l'instruction conventionnelle (C. pr. civ., art. 131 s.) : désignation par les parties, obligations déontologiques, intervention du juge en cas de blocage, et faculté nouvelle de concilier les parties ouverte par l'abrogation de l'article 240.",
     reference: "AJDI 2025, n° 11, p. 745",
+    coAuthors: ["Philippe Favre-Réguillon"],
     image: "/images/pub-1.png",
     en: {
       date: "November 2025",
