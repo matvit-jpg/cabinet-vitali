@@ -152,11 +152,15 @@ export const interventions: PublicationEntry[] = [
     date: "30 octobre 2026",
     source: "Compagnie des experts près la cour administrative d'appel de Marseille (CECAAM) — colloque « Les usages de l'IA pour les experts de justice », en visioconférence",
     title: "Les risques de l'IA dans l'évaluation immobilière",
+    summary:
+      "Intervention sur ce que l'intelligence artificielle change dans l'évaluation immobilière. Elle distingue l'outil d'assistance du modèle qui produit une valeur, rappelle les exigences de la Charte de l'expertise (visite, confidentialité, information du client, traçabilité, formation) et conclut qu'une valeur d'expertise suppose une démonstration, dont l'expert signataire répond seul.",
     image: "/images/cecaam.png",
     en: {
       date: "30 October 2026",
       source: "Association of experts at the Marseille administrative court of appeal (CECAAM) — conference “Uses of AI for court experts”, online",
       title: "The risks of AI in real estate valuation",
+      summary:
+        "Talk on what artificial intelligence changes in property valuation. It distinguishes tools that assist from models that produce a value, recalls the requirements of the French valuation charter (site visit, confidentiality, client information, traceability, training) and concludes that an expert valuation requires reasoning for which the signing expert alone is accountable.",
     },
   },
   {
@@ -166,12 +170,16 @@ export const interventions: PublicationEntry[] = [
     source: "Barreau de Paris — sous-commission des baux commerciaux",
     title:
       "Le rôle renforcé de l'expert selon le décret n° 2025-660 du 18 juillet 2025 relatif à l'instruction conventionnelle et aux modes amiables de résolution des différends",
+    summary:
+      "Présentation de la place de l'expert après le décret du 18 juillet 2025 : désignation par les parties, définition conventionnelle de la mission, indépendance, recours au juge en cas de blocage et valeur probante du rapport. L'intervention aborde aussi la conciliation, ainsi que les limites et les conditions de réussite de la réforme.",
     image: "/images/pub-5.jpg",
     en: {
       date: "17 September 2025",
       source: "Paris Bar — commercial leases sub-committee",
       title:
         "The expert's enhanced role under decree no. 2025-660 of 18 July 2025 on party-led case preparation (instruction conventionnelle) and amicable dispute resolution",
+      summary:
+        "Presentation of the expert's position after the decree of 18 July 2025: appointment by the parties, contractual definition of the assignment, independence, recourse to the judge in case of deadlock, and evidential value of the report. It also covers conciliation, along with the limits of the reform and the conditions for its success.",
     },
   },
   {
@@ -180,11 +188,15 @@ export const interventions: PublicationEntry[] = [
     date: "2 juin 2022",
     source: "Rencontres nationales des baux commerciaux (RNBC), 2e édition — Aix-en-Provence",
     title: "Le contentieux Covid, la révision et les valeurs locatives",
+    summary:
+      "Atelier animé avec Alain Confino, avocat au barreau de Paris. Il traite de l'exigibilité des loyers pendant la crise sanitaire, puis de la révision du loyer (C. com., art. L. 145-38 et L. 145-39) et de la révision pour imprévision, et enfin de l'évolution des valeurs locatives, avec l'exemple de Marseille et les difficultés de preuve rencontrées par l'expert.",
     image: "/images/rnbc-2022.jpeg",
     en: {
       date: "2 June 2022",
       source: "French national commercial leases conference (RNBC), 2nd edition — Aix-en-Provence",
       title: "Covid-related litigation, rent revision and rental values",
+      summary:
+        "Workshop led with Alain Confino, member of the Paris Bar. It covers whether rent remained payable during the health crisis, then rent revision (Commercial Code, art. L. 145-38 and L. 145-39) and revision for unforeseen circumstances, and finally trends in rental values, using the example of Marseille and the evidential difficulties faced by the expert.",
     },
   },
   {
@@ -193,11 +205,15 @@ export const interventions: PublicationEntry[] = [
     date: "3 décembre 2021",
     source: "RNEI, 7e édition (Edilaix)",
     title: "Atelier « Les commerces »",
+    summary:
+      "Atelier consacré aux effets de la crise sanitaire et du commerce en ligne sur l'évaluation des commerces. Il examine la valeur locative en cours de bail et au renouvellement, l'incidence des clauses du bail, puis les conséquences sur la valeur des fonds de commerce, du droit au bail et des murs commerciaux.",
     image: "/images/pub-6.jpg",
     en: {
       date: "3 December 2021",
       source: "RNEI, 7th edition (Edilaix)",
       title: "Workshop on retail premises",
+      summary:
+        "Workshop on how the health crisis and online retail affect the valuation of retail premises. It examines rental value during the lease and on renewal, the effect of lease clauses, and the consequences for the value of businesses, leasehold rights and freehold retail property.",
     },
   },
   {
@@ -206,11 +222,15 @@ export const interventions: PublicationEntry[] = [
     date: "3 juin 2021",
     source: "Rencontres nationales des baux commerciaux (RNBC), 1re édition — Aix-en-Provence",
     title: "Le loyer révisé : la révision du loyer en cours de bail après le Covid",
+    summary:
+      "Atelier animé avec Julien Prigent, avocat au barreau de Paris. Il compare l'indexation contractuelle et la révision légale du loyer (C. com., art. L. 145-38 et L. 145-39), détaille les conditions du déplafonnement en cours de bail et s'interroge sur la prise en compte de la crise sanitaire, faute de références de loyers suffisantes.",
     image: "/images/pub-7.png",
     en: {
       date: "3 June 2021",
       source: "French national commercial leases conference (RNBC), 1st edition — Aix-en-Provence",
       title: "Rent revision during the lease after Covid",
+      summary:
+        "Workshop led with Julien Prigent, member of the Paris Bar. It compares contractual indexation with statutory rent revision (Commercial Code, art. L. 145-38 and L. 145-39), sets out the conditions for lifting the rent cap during the lease, and considers how to take the health crisis into account when rental evidence is scarce.",
     },
   },
 ];
