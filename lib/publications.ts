@@ -51,6 +51,8 @@ export const publications: PublicationEntry[] = [
       "Étude de la valeur locative de renouvellement et de l'indemnité d'éviction des résidences de tourisme : qualification des locaux, adaptation de la méthode hôtelière, recette théorique et taux d'effort, puis calcul de l'indemnité à partir du chiffre d'affaires, à la lumière de la jurisprudence. Un article de synthèse sur le même sujet a paru dans Le Mag Experts Fonciers n° 26 (mars 2026, p. 20-22).",
     reference: "Cahier n° 24",
     badge: "Experts fonciers",
+    // Visuel provisoire : couverture du Mag n° 26, en attendant celle du Cahier n° 24.
+    image: "/images/experts-fonciers-mag-26.jpg",
     en: {
       date: "December 2025",
       source: "Le Cahier, journal of the French confederation of land valuers (Confédération des experts fonciers)",
