@@ -38,7 +38,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <script defer src="https://cloud.umami.is/script.js" data-website-id="fd28c0b6-a6cf-4541-84c6-4a98a0bda50a" />
+        <script defer src="https://cloud.umami.is/script.js" data-website-id="f06443bd-96d0-4d84-87e7-96d0cbb82691" />
         <Header />
         <main>{children}</main>
         <Footer />
