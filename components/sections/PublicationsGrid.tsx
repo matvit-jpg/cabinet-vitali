@@ -21,7 +21,7 @@ export function PublicationsGrid({ lang = "fr" }: { lang?: "fr" | "en" }) {
     { id: "intervention" as const, label: en ? "Talks" : "Interventions", count: interventions.length },
   ];
   const tagOf = (p: PublicationEntry) =>
-    p.kind === "intervention" ? (en ? "Talk" : "Intervention") : p.reference ? "AJDI" : en ? "Opinion piece" : "Tribune";
+    p.kind === "intervention" ? (en ? "Talk" : "Intervention") : p.badge ? p.badge : p.reference ? "AJDI" : en ? "Opinion piece" : "Tribune";
 
   const close = useCallback(() => setActiveIndex(null), []);
 

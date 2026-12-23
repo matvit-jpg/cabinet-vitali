@@ -43,6 +43,24 @@ export const publications: PublicationEntry[] = [
   },
   {
     kind: "publication",
+    iso: "2025-12-01",
+    date: "Décembre 2025",
+    source: "Le Cahier, revue des Experts fonciers (Confédération des experts fonciers)",
+    title: "Valeur locative et indemnité d'éviction des résidences de tourisme",
+    summary:
+      "Étude de la valeur locative de renouvellement et de l'indemnité d'éviction des résidences de tourisme : qualification des locaux, adaptation de la méthode hôtelière, recette théorique et taux d'effort, puis calcul de l'indemnité à partir du chiffre d'affaires, à la lumière de la jurisprudence. Un article de synthèse sur le même sujet a paru dans Le Mag Experts Fonciers n° 26 (mars 2026, p. 20-22).",
+    reference: "Cahier n° 24",
+    badge: "Experts fonciers",
+    en: {
+      date: "December 2025",
+      source: "Le Cahier, journal of the French confederation of land valuers (Confédération des experts fonciers)",
+      title: "Rental value and eviction compensation for tourist residences",
+      summary:
+        "Study of rental value on lease renewal and eviction compensation for tourist residences: classification of the premises, adaptation of the hotel method, theoretical revenue and rent-to-revenue ratio, then calculation of compensation from turnover, in the light of case law. A shorter article on the same subject appeared in Le Mag Experts Fonciers no. 26 (March 2026, pp. 20-22).",
+    },
+  },
+  {
+    kind: "publication",
     iso: "2025-11-30",
     date: "Novembre 2025",
     source: "Actualité juridique Droit immobilier (Lefebvre Dalloz)",
