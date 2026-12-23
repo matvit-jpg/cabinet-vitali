@@ -43,25 +43,6 @@ export const publications: PublicationEntry[] = [
   },
   {
     kind: "publication",
-    iso: "2026-12-01",
-    date: "Décembre 2026",
-    source: "Actualité juridique Droit immobilier, spécial baux commerciaux (Lefebvre Dalloz)",
-    title: "L'évaluation des sociétés immobilières en 2026 : méthodes pour sécuriser l'expertise",
-    summary:
-      "Seconde étude coécrite avec Laurent Roustouil, à visée pratique. Elle traite de la valeur locative de marché devenue critère de qualification fiscale, propose dix diligences pour sécuriser le rapport d'expertise et une méthode en neuf étapes pour évaluer les titres, de l'immeuble jusqu'aux parts, illustrée par un exemple chiffré.",
-    reference: "AJDI 2026, n° 12, cahier 2, p. 946",
-    coAuthors: ["Laurent Roustouil"],
-    image: "/images/ajdi-2026-12.jpg",
-    en: {
-      date: "December 2026",
-      source: `${AJDI_EN}, commercial leases issue`,
-      title: "Valuing real estate companies in 2026: methods for a robust expert report",
-      summary:
-        "Second study co-written with Laurent Roustouil, with a practical focus. It covers market rental value as a criterion for tax classification, proposes ten checks to make the expert report more robust, and sets out a nine-step method for valuing shares, from the building to the securities, with a worked example.",
-    },
-  },
-  {
-    kind: "publication",
     iso: "2025-11-30",
     date: "Novembre 2025",
     source: "Actualité juridique Droit immobilier (Lefebvre Dalloz)",
