@@ -9,6 +9,8 @@ import { Button } from "@/components/ui/Button";
 import { ExpertiseIcon } from "@/lib/icons-expertise";
 import { expertiseSections } from "@/lib/expertise-sections";
 import { PageHeader } from "@/components/layout/PageHeader";
+import { FaqList } from "@/components/ui/FaqList";
+import { faqBySlug } from "@/lib/faq";
 
 export function generateStaticParams() {
   return expertises.map((e) => ({ slug: e.slug }));
@@ -38,6 +40,7 @@ export default function ExpertiseDetailPage({
   const intro = parts[0] ?? expertise.fullDescription;
   const rest = parts.slice(1);
   const sections = expertiseSections[expertise.slug]?.sections ?? [];
+  const faq = faqBySlug[expertise.slug] ?? [];
 
   return (
     <>
@@ -95,6 +98,17 @@ export default function ExpertiseDetailPage({
                 ))}
               </ul>
             </div>
+
+            {faq.length > 0 && (
+              <div className="mt-14 border-t border-grey-light pt-10">
+                <h2 className="font-display text-2xl font-semibold text-navy">
+                  Questions fréquentes
+                </h2>
+                <div className="mt-6">
+                  <FaqList items={faq} />
+                </div>
+              </div>
+            )}
 
           </div>
 

@@ -33,8 +33,8 @@ export function DecideursLogo() {
               à titre amiable.
             </p>
             <p>
-              Le cabinet intervient dans les Bouches-du-Rhône et les départements
-              limitrophes.
+              Le cabinet intervient principalement en région
+              Provence-Alpes-Côte d&apos;Azur.
             </p>
           </div>
         </div>

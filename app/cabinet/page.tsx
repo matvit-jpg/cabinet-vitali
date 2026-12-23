@@ -10,7 +10,7 @@ import { LogoCarousel } from "@/components/sections/LogoCarousel";
 
 export const metadata = createMetadata({
   title: "Le cabinet — Serge Vitali, expert judiciaire",
-  description: "Serge Vitali, expert judiciaire près la Cour d'appel d'Aix-en-Provence, certifié REV, président de l'EEFIC : expertise immobilière judiciaire et amiable.",
+  description: "Serge Vitali, expert près la Cour d'appel d'Aix-en-Provence, certifié REV, président de l'EEFIC : expertise immobilière judiciaire et amiable.",
   path: "/cabinet",
   languages: languageAlternates("/cabinet", "/en/firm"),
 });
@@ -36,7 +36,7 @@ export default function CabinetPage() {
             </p>
             <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-navy md:text-6xl lg:text-7xl">Le Cabinet</h1>
             <p className="mt-6 max-w-2xl text-left font-sans text-base font-light leading-relaxed text-navy/75 md:text-xl">
-              Serge Vitali, expert judiciaire près la Cour d&apos;appel d&apos;Aix-en-Provence et la Cour administrative d&apos;appel de Marseille. Rigueur méthodologique et indépendance, en contentieux comme en amiable.
+              Serge Vitali, expert près la Cour d&apos;appel d&apos;Aix-en-Provence et la Cour administrative d&apos;appel de Marseille. Rigueur méthodologique et indépendance, en contentieux comme en amiable.
             </p>
             <GoldRule className="mt-8 h-px max-w-3xl bg-gold-dark/40" />
             <dl className="mt-8 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-6 md:grid-cols-4">

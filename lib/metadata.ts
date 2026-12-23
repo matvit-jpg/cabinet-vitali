@@ -69,7 +69,7 @@ export function jsonLdProfessionalService() {
         name: SITE.cabinetFull,
         legalName: "SARL Cabinet VITALI",
         description:
-          "Cabinet d'expertise immobilière dirigé par Serge Vitali, expert judiciaire inscrit près la Cour d'appel d'Aix-en-Provence et la Cour administrative d'appel de Marseille : valeur vénale, valeur locative de renouvellement, indemnité d'éviction, préjudices immobiliers, évaluation de parts de sociétés immobilières.",
+          "Cabinet d'expertise immobilière dirigé par Serge Vitali, expert près la Cour d'appel d'Aix-en-Provence et la Cour administrative d'appel de Marseille : valeur vénale, valeur locative de renouvellement, indemnité d'éviction, préjudices immobiliers, évaluation de parts de sociétés immobilières.",
         url,
         logo: `${url}/images/logo.jpg`,
         image: `${url}/og`,
@@ -124,7 +124,7 @@ export function jsonLdProfessionalService() {
         "@id": `${url}/#serge-vitali`,
         name: "Serge Vitali",
         jobTitle:
-          "Expert judiciaire près la Cour d'appel d'Aix-en-Provence et la Cour administrative d'appel de Marseille",
+          "Expert près la Cour d'appel d'Aix-en-Provence et la Cour administrative d'appel de Marseille",
         worksFor: { "@id": `${url}/#organization` },
         url: `${url}/cabinet`,
         sameAs: [SITE.linkedInUrl],

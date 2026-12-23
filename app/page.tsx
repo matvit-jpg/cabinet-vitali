@@ -12,7 +12,7 @@ export const metadata = {
   ...createMetadata({
     title: "Accueil",
     description:
-      "Expert immobilier à Marseille, Aubagne et Aix, en PACA. Serge Vitali, expert de justice près la Cour d'appel d'Aix-en-Provence : valeur vénale, valeur locative, indemnité d'éviction.",
+      "Expert immobilier à Marseille, Aubagne et Aix, en PACA. Serge Vitali, expert près la Cour d'appel d'Aix-en-Provence : valeur vénale, valeur locative, indemnité d'éviction.",
     path: "/",
     languages: languageAlternates("/", "/en"),
   }),
