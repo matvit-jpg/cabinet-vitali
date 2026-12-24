@@ -22,7 +22,7 @@ export function ExpertiseGrid() {
         </FadeInSection>
         <Divider />
         <StaggerList className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {["expertises-judiciaires", "valeurs-locatives", "indemnite-eviction", "evaluation-immobiliere"].map((slug) => {
+          {["valeurs-locatives", "indemnite-eviction", "evaluation-immobiliere", "expertises-judiciaires"].map((slug) => {
             const e = expertises.find((x) => x.slug === slug)!;
             return <ExpertiseListCard key={e.slug} {...e} />;
           })}
