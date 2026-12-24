@@ -53,7 +53,9 @@ fieldset{border:0;margin:0;padding:0}legend{display:block;width:100%}
 button{font:500 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:3px;cursor:pointer;background:none;border:1px solid var(--nuit);color:var(--nuit)}
 button.lien{border:0;padding:0;font-weight:400;color:var(--orf);text-decoration:underline;text-underline-offset:3px}
 .res{background:var(--nuit);color:#f4f1e8;padding:clamp(22px,3vw,38px);border-radius:3px;position:sticky;top:16px}
-.res p{margin:0 0 12px}.res .intit{color:#cfd5dc;margin:0;font-size:15px}
+.res p{margin:0 0 12px}
+#suite{margin-top:18px;padding-top:18px;border-top:1px solid var(--or)}#suite h3{font:600 22px/1.2 "Cormorant Garamond",Georgia,serif;color:#fff;margin:0 0 8px}#suite p{font-size:15px;color:#cfd5dc}
+#suite a{display:inline-block;background:var(--or);color:var(--nuit);font-weight:500;font-size:15px;text-decoration:none;padding:11px 20px;border-radius:3px}.res .intit{color:#cfd5dc;margin:0;font-size:15px}
 #montant{font:600 clamp(40px,6vw,64px)/1.05 "Cormorant Garamond",Georgia,serif;color:#fff;margin:6px 0 8px;font-variant-numeric:lining-nums tabular-nums;overflow-wrap:anywhere}
 #etat{color:var(--or);font-weight:500;font-size:16px;margin-bottom:0}
 #barres:not(:empty){margin-top:20px}
@@ -105,6 +107,7 @@ button.lien{border:0;padding:0;font-weight:400;color:var(--orf);text-decoration:
 <div id="frise" class="frise" hidden></div>
 <div id="detail"></div>
 <ul id="notes"></ul>
+<div id="suite" hidden><h3 id="suite-t"></h3><p id="suite-p"></p><a href="/contact">Faire évaluer la valeur locative</a></div>
 </section>
 </div>
 
@@ -192,6 +195,11 @@ function maj(){
   const vf=!e.long&&!cas.length&&r.mois!=null&&(r.etat==='plafonne'||r.etat==='ecarte');$('frise').hidden=!vf;
   if(vf){const dep=r.motifs.includes('prolongation');$('frise').innerHTML=`<div>Durée du bail expiré : ${dep&&r.mois===144?'plus de 12 ans':duree(r.mois)}</div><div class="piste"><u style="width:${(Math.min(r.mois/12,13.5)/13.5*100).toFixed(1)}%"></u><i style="left:66.667%"></i><i style="left:88.889%"></i></div><div class="ech"><span>Prise d'effet</span><span style="left:66.667%">9 ans</span><span style="left:88.889%">12 ans</span></div>`}
   $('notes').innerHTML=n.map(x=>`<li>${x}</li>`).join('');
+  const calcule=(r.etat==='plafonne'||r.etat==='ecarte'||cas.length>0&&r.etat!=='bloque'&&r.etat!=='incomplet'&&r.etat!=='erreur')&&!e.clause;
+  $('suite').hidden=!calcule;
+  if(calcule){const p=r.etat==='plafonne'&&!cas.length;
+    $('suite-t').textContent=p?"Et la valeur locative ?":'La valeur locative reste à déterminer';
+    $('suite-p').textContent=p?"Une modification notable des éléments mentionnés aux 1° à 4° de l'article L. 145-33 du Code de commerce peut écarter ce plafond. Cette appréciation, comme celle de la valeur locative, relève d'une expertise.":"Lorsque le plafonnement est écarté, le loyer renouvelé correspond à la valeur locative. Sa détermination relève d'une expertise.";}
 }
 ids.forEach(i=>{$(i).addEventListener('input',ev=>{if(ev.isTrusted||ev.target.closest('.date'))saisie=true},true);$(i).addEventListener('input',maj);$(i).addEventListener('change',maj);$(i).addEventListener('blur',maj)});
 // Calendrier
