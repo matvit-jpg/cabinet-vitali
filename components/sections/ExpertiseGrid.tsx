@@ -27,6 +27,17 @@ export function ExpertiseGrid() {
             return <ExpertiseListCard key={e.slug} {...e} />;
           })}
         </StaggerList>
+        <div className="mt-14 flex flex-col items-start gap-5 rounded-sm bg-navy px-6 py-7 md:flex-row md:items-center md:justify-between md:px-10">
+          <div>
+            <h2 className="font-display text-xl font-semibold text-ivory md:text-2xl">Calcul du loyer plafonné</h2>
+            <p className="mt-2 max-w-2xl font-sans text-sm font-light text-ivory/80 md:text-base">
+              Bail commercial renouvelé : estimez le plafond prévu à l&apos;article L. 145-34 du Code de commerce.
+            </p>
+          </div>
+          <a href="/outils/loyer-plafonne" className="inline-flex shrink-0 items-center rounded-sm bg-gold px-6 py-3 font-sans text-sm font-medium text-navy transition-colors hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+            Utiliser le calculateur
+          </a>
+        </div>
         <div className="mt-14 flex flex-col items-center gap-6 md:flex-row md:justify-between">
           <Button href="/expertises" variant="secondary">
             Voir toutes nos expertises
