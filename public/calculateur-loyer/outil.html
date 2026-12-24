@@ -181,7 +181,7 @@ function maj(){
     }
     if(r.provisoire&&r.plafond)n.push("Calcul provisoire : l'indice applicable à cette date n'est peut-être pas encore publié. Le dernier indice connu est utilisé.");
     if(r.variante&&r.plafond&&(r.etat==='plafonne'||cas.length))n.push(`Un indice a paru à quelques jours de cette date. Avec celui du ${trim(r.variante.fin)}, le plafond serait de ${eur(r.variante.plafond)}. Vérifiez la date de publication à retenir.`);
-    if(r.pme&&r.plafond&&(r.etat==='plafonne'||cas.length))n.push("Petites et moyennes entreprises : les lois du 16 août 2022 et du 7 juillet 2023 ont limité à 3,5 % la variation annuelle de l'ILC du 2e trimestre 2022 au 1er trimestre 2024. L'administration étend cette limite au renouvellement, ce qui est discuté. Elle n'est pas appliquée ici et pourrait réduire le plafond.");
+    if(r.pme&&r.plafond&&(r.etat==='plafonne'||cas.length))n.push("Petites et moyennes entreprises : pour la révision du loyer, la loi a limité à 3,5 % la variation annuelle de l'ILC prise en compte, du 2e trimestre 2022 au 1er trimestre 2024. L'administration étend cette limite au renouvellement, mais cette extension n'est pas établie en droit. Le plafond affiché ci-dessus n'en tient pas compte : pour une PME, il pourrait être moins élevé.");
     bars=[['Loyer initial',e.loyer,'']];if(r.plafond)bars.push([r.etat==='ecarte'&&!cas.length?'Loyer indexé':'Plafond',r.plafond,'o']);
     if(bars.length<2)bars=[];
   }
