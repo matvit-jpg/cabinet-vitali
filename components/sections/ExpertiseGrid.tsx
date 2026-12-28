@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Download, Eye } from "lucide-react";
 import { StaggerList } from "@/components/motion/Stagger";
 import { expertises } from "@/lib/expertises";
@@ -6,6 +7,15 @@ import { Divider } from "@/components/ui/Divider";
 import { ExpertiseListCard } from "@/components/sections/ExpertiseListCard";
 import { FadeInSection } from "@/components/motion/FadeInSection";
 import { Button } from "@/components/ui/Button";
+
+const outilsAccueil = [
+  { label: "Loyer plafonné", href: "/outils/loyer-plafonne" },
+  { label: "Loyer indexé", href: "/outils#indexation" },
+  { label: "Révision triennale", href: "/outils#revision-triennale" },
+  { label: "Capitalisation du loyer", href: "/outils#capitalisation" },
+  { label: "Usufruit et nue-propriété", href: "/outils#usufruit" },
+  { label: "Viager", href: "/outils#viager" },
+];
 
 export function ExpertiseGrid() {
   return (
@@ -29,14 +39,23 @@ export function ExpertiseGrid() {
         </StaggerList>
         <div className="mt-14 flex flex-col items-start gap-5 rounded-sm bg-navy px-6 py-7 md:flex-row md:items-center md:justify-between md:px-10">
           <div>
-            <h2 className="font-display text-xl font-semibold text-ivory md:text-2xl">Calcul du loyer plafonné</h2>
+            <h2 className="font-display text-xl font-semibold text-ivory md:text-2xl">Nos outils en ligne</h2>
             <p className="mt-2 max-w-2xl font-sans text-sm font-light text-ivory/80 md:text-base">
-              Bail commercial renouvelé : estimez le plafond prévu à l&apos;article L. 145-34 du Code de commerce.
+              Baux commerciaux, valeur vénale, successions : faites un premier calcul, retrouvez les règles essentielles et les pièces à réunir.
             </p>
+            <ul className="mt-5 flex flex-wrap gap-2">
+              {outilsAccueil.map((o) => (
+                <li key={o.href}>
+                  <Link href={o.href} className="inline-flex min-h-[40px] items-center rounded-sm border border-gold/50 px-4 font-sans text-sm text-ivory transition-colors hover:border-gold hover:bg-gold hover:text-navy">
+                    {o.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
-          <a href="/outils/loyer-plafonne" className="inline-flex shrink-0 items-center rounded-sm bg-gold px-6 py-3 font-sans text-sm font-medium text-navy transition-colors hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
-            Utiliser le calculateur
-          </a>
+          <Link href="/outils" className="inline-flex shrink-0 items-center rounded-sm bg-gold px-6 py-3 font-sans text-sm font-medium text-navy transition-colors hover:bg-gold-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold">
+            Voir tous les outils
+          </Link>
         </div>
         <div className="mt-14 flex flex-col items-center gap-6 md:flex-row md:justify-between">
           <Button href="/expertises" variant="secondary">

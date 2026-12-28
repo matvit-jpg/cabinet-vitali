@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import Link from "next/link";
 import { createMetadata } from "@/lib/metadata";
 import { expertises, getExpertiseBySlug } from "@/lib/expertises";
@@ -11,6 +11,7 @@ import { expertiseSections } from "@/lib/expertise-sections";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { FaqList } from "@/components/ui/FaqList";
 import { faqBySlug } from "@/lib/faq";
+import { outilsParDomaine } from "@/lib/outils-domaines";
 
 export function generateStaticParams() {
   return expertises.map((e) => ({ slug: e.slug }));
@@ -41,6 +42,7 @@ export default function ExpertiseDetailPage({
   const rest = parts.slice(1);
   const sections = expertiseSections[expertise.slug]?.sections ?? [];
   const faq = faqBySlug[expertise.slug] ?? [];
+  const outils = outilsParDomaine[expertise.slug] ?? [];
 
   return (
     <>
@@ -72,6 +74,30 @@ export default function ExpertiseDetailPage({
               </div>
             )}
 
+            {outils.length > 0 && (
+              <div className="mt-10 rounded-sm border border-gold/30 bg-ivory p-6">
+                <h2 className="font-display text-2xl font-semibold text-navy">
+                  {outils.length > 1 ? "Outils pour ce domaine" : "Outil pour ce domaine"}
+                </h2>
+                <ul className={`mt-5 grid gap-3 ${outils.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  {outils.map((o) => (
+                    <li key={o.href}>
+                      <Link
+                        href={o.href}
+                        className="group flex h-full items-center justify-between gap-4 rounded-sm border border-grey-light bg-white p-4 transition-colors hover:border-gold-dark"
+                      >
+                        <span>
+                          <span className="block font-sans text-base font-medium text-navy">{o.label}</span>
+                          <span className="mt-1 block font-sans text-sm font-light text-grey-mid">{o.description}</span>
+                        </span>
+                        <ArrowRight className="h-4 w-4 shrink-0 text-gold-dark transition-transform group-hover:translate-x-1" aria-hidden />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             {sections.map((sec) => (
               <div key={sec.heading} className="mt-12">
                 <h2 className="font-display text-2xl font-semibold text-navy">
@@ -82,22 +108,6 @@ export default function ExpertiseDetailPage({
                     <p key={i}>{p}</p>
                   ))}
                 </div>
-                {expertise.slug === "valeurs-locatives" && sec.heading.startsWith("Plafonnement") && (
-                  <div className="mt-6 flex flex-col gap-4 rounded-sm border border-gold/30 bg-ivory p-6 sm:flex-row sm:items-center sm:justify-between">
-                    <div>
-                      <p className="font-display text-xl font-semibold text-navy">Calculer le loyer plafonné</p>
-                      <p className="mt-1 font-sans text-sm font-light text-grey-mid">
-                        Plafond du loyer renouvelé d&apos;après les indices ILC et ILAT de l&apos;INSEE.
-                      </p>
-                    </div>
-                    <Link
-                      href="/outils/loyer-plafonne"
-                      className="shrink-0 font-sans text-sm font-medium text-navy underline decoration-gold underline-offset-4 hover:text-gold"
-                    >
-                      Ouvrir le calculateur
-                    </Link>
-                  </div>
-                )}
               </div>
             ))}
 

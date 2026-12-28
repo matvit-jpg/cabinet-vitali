@@ -11,12 +11,34 @@ const GEN = {"F":{"50":{"s":[0.99825,0.99633,0.99432,0.99222,0.98996,0.98741,0.9
 
 
 
+// Adresses directes (/outils#...) : onglet, sous-onglet et, le cas échéant, calculateur à ouvrir.
+const ADRESSES = {
+  renouvellement: ['baux', 'bail'], revision: ['baux', 'revision'], eviction: ['baux', 'conge'],
+  indexation: ['baux', 'revision', 1], 'revision-triennale': ['baux', 'revision', 1], 'variation-quart': ['baux', 'revision', 1],
+  'parts-de-spi': ['parts', 'parts'], 'valeur-venale': ['venale', 'venale'], capitalisation: ['venale', 'venale', 1],
+  construction: ['construction', 'construction'], usufruit: ['partage', 'partage', 1], viager: ['partage', 'partage', 1],
+  'perte-de-valeur': ['perte', 'perte', 1],
+};
+
 export class OutilsPage extends Component<object, any> {
+  haut = null;
+  ouvrir = () => {
+    const nom = window.location.hash.slice(1);
+    const a = Object.prototype.hasOwnProperty.call(ADRESSES, nom) ? ADRESSES[nom] : null;
+    if (!a) return;
+    this.setState({ d: a[0], s: a[1] }, () => {
+      const x = a[2] ? document.getElementById(nom) : null;
+      if (x) x.open = true;
+      window.setTimeout(() => (x || this.haut)?.scrollIntoView({ behavior: 'instant', block: 'start' }), 60);
+    });
+  };
+  componentDidMount() { this.ouvrir(); window.addEventListener('hashchange', this.ouvrir); }
+  componentWillUnmount() { window.removeEventListener('hashchange', this.ouvrir); }
   render() {
     const { capiVal, domains, hasSubs, idxNew, isPlafond, isRevision, isSpi, majI, majT, on, pieces, qi, qt, r, subs, t_conge, t_construction, t_partage, t_perte, t_plafond, t_revision, t_venale, texte, titre, triCap, usuN, usuU, v, vgOcc, vgRente } = this.renderVals() as any;
     return (
 <div className="font-sans text-text" style={{ fontSize: 16, lineHeight: 1.6 }}>
-<section style={{"maxWidth": "1140px", "margin": "0 auto", "padding": "28px 24px 48px"}}>
+<section ref={(n) => { this.haut = n; }} style={{"scrollMarginTop": "110px", "maxWidth": "1140px", "margin": "0 auto", "padding": "28px 24px 48px"}}>
 <div style={{"display": "flex", "flexWrap": "wrap", "gap": "10px"}}>
 {(domains || []).map((o: any, i2: number) => (<Fragment key={i2}>
 <button type={"button"} onClick={o.pick} aria-pressed={o.on} style={o.style}>
@@ -65,7 +87,7 @@ export class OutilsPage extends Component<object, any> {
 <div style={{"margin": "0 0 10px", "fontSize": "13px", "fontWeight": "600", "letterSpacing": "1.5px", "textTransform": "uppercase", "color": "#89731F"}}>
 {"Calculer"}
 </div>
-<details style={{"margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
+<details id="indexation" style={{"scrollMarginTop": "130px", "margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
 <summary style={{"cursor": "pointer", "padding": "14px 16px", "background": "#0D1B2A", "color": "#FFFFFF", "fontFamily": "var(--font-cormorant), Georgia, serif", "fontSize": "21px", "fontWeight": "600"}}>
 <span style={{"display": "inline-block", "marginRight": "12px", "padding": "2px 8px", "verticalAlign": "middle", "background": "#C4A82F", "color": "#0D1B2A", "fontFamily": "var(--font-dm-sans), sans-serif", "fontSize": "11px", "fontWeight": "600", "letterSpacing": "1px"}}>
 {"CALCUL"}
@@ -170,7 +192,7 @@ export class OutilsPage extends Component<object, any> {
 </div>
 </div>
 </details>
-<details style={{"margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
+<details id="revision-triennale" style={{"scrollMarginTop": "130px", "margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
 <summary style={{"cursor": "pointer", "padding": "14px 16px", "background": "#0D1B2A", "color": "#FFFFFF", "fontFamily": "var(--font-cormorant), Georgia, serif", "fontSize": "21px", "fontWeight": "600"}}>
 <span style={{"display": "inline-block", "marginRight": "12px", "padding": "2px 8px", "verticalAlign": "middle", "background": "#C4A82F", "color": "#0D1B2A", "fontFamily": "var(--font-dm-sans), sans-serif", "fontSize": "11px", "fontWeight": "600", "letterSpacing": "1px"}}>
 {"CALCUL"}
@@ -283,7 +305,7 @@ export class OutilsPage extends Component<object, any> {
 </div>
 </div>
 </details>
-<details style={{"margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
+<details id="variation-quart" style={{"scrollMarginTop": "130px", "margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
 <summary style={{"cursor": "pointer", "padding": "14px 16px", "background": "#0D1B2A", "color": "#FFFFFF", "fontFamily": "var(--font-cormorant), Georgia, serif", "fontSize": "21px", "fontWeight": "600"}}>
 <span style={{"display": "inline-block", "marginRight": "12px", "padding": "2px 8px", "verticalAlign": "middle", "background": "#C4A82F", "color": "#0D1B2A", "fontFamily": "var(--font-dm-sans), sans-serif", "fontSize": "11px", "fontWeight": "600", "letterSpacing": "1px"}}>
 {"CALCUL"}
@@ -634,7 +656,7 @@ export class OutilsPage extends Component<object, any> {
 </>) : null}
 {t_venale ? (<>
 <div style={{"marginTop": "16px"}}>
-<details style={{"margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
+<details id="capitalisation" style={{"scrollMarginTop": "130px", "margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
 <summary style={{"cursor": "pointer", "padding": "14px 16px", "background": "#0D1B2A", "color": "#FFFFFF", "fontFamily": "var(--font-cormorant), Georgia, serif", "fontSize": "21px", "fontWeight": "600"}}>
 <span style={{"display": "inline-block", "marginRight": "12px", "padding": "2px 8px", "verticalAlign": "middle", "background": "#C4A82F", "color": "#0D1B2A", "fontFamily": "var(--font-dm-sans), sans-serif", "fontSize": "11px", "fontWeight": "600", "letterSpacing": "1px"}}>
 {"CALCUL"}
@@ -844,7 +866,7 @@ export class OutilsPage extends Component<object, any> {
 </>) : null}
 {t_partage ? (<>
 <div style={{"marginTop": "16px"}}>
-<details style={{"margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
+<details id="usufruit" style={{"scrollMarginTop": "130px", "margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
 <summary style={{"cursor": "pointer", "padding": "14px 16px", "background": "#0D1B2A", "color": "#FFFFFF", "fontFamily": "var(--font-cormorant), Georgia, serif", "fontSize": "21px", "fontWeight": "600"}}>
 <span style={{"display": "inline-block", "marginRight": "12px", "padding": "2px 8px", "verticalAlign": "middle", "background": "#C4A82F", "color": "#0D1B2A", "fontFamily": "var(--font-dm-sans), sans-serif", "fontSize": "11px", "fontWeight": "600", "letterSpacing": "1px"}}>
 {"CALCUL"}
@@ -915,7 +937,7 @@ export class OutilsPage extends Component<object, any> {
 </div>
 </div>
 </details>
-<details style={{"margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
+<details id="viager" style={{"scrollMarginTop": "130px", "margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
 <summary style={{"cursor": "pointer", "padding": "14px 16px", "background": "#0D1B2A", "color": "#FFFFFF", "fontFamily": "var(--font-cormorant), Georgia, serif", "fontSize": "21px", "fontWeight": "600"}}>
 <span style={{"display": "inline-block", "marginRight": "12px", "padding": "2px 8px", "verticalAlign": "middle", "background": "#C4A82F", "color": "#0D1B2A", "fontFamily": "var(--font-dm-sans), sans-serif", "fontSize": "11px", "fontWeight": "600", "letterSpacing": "1px"}}>
 {"CALCUL"}
@@ -1040,7 +1062,7 @@ export class OutilsPage extends Component<object, any> {
 </>) : null}
 {t_perte ? (<>
 <div style={{"marginTop": "16px"}}>
-<details style={{"margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
+<details id="perte-de-valeur" style={{"scrollMarginTop": "130px", "margin": "0 0 10px", "border": "1px solid #C4A82F", "background": "#FFFFFF"}}>
 <summary style={{"cursor": "pointer", "padding": "14px 16px", "background": "#0D1B2A", "color": "#FFFFFF", "fontFamily": "var(--font-cormorant), Georgia, serif", "fontSize": "21px", "fontWeight": "600"}}>
 <span style={{"display": "inline-block", "marginRight": "12px", "padding": "2px 8px", "verticalAlign": "middle", "background": "#C4A82F", "color": "#0D1B2A", "fontFamily": "var(--font-dm-sans), sans-serif", "fontSize": "11px", "fontWeight": "600", "letterSpacing": "1px"}}>
 {"AIDE"}
