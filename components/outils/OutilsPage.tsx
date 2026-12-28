@@ -35,7 +35,7 @@ export class OutilsPage extends Component<object, any> {
   componentDidMount() { this.ouvrir(); window.addEventListener('hashchange', this.ouvrir); }
   componentWillUnmount() { window.removeEventListener('hashchange', this.ouvrir); }
   render() {
-    const { capiVal, domains, hasSubs, idxNew, isPlafond, isRevision, isSpi, majI, majT, on, pieces, qi, qt, r, subs, t_conge, t_construction, t_partage, t_perte, t_plafond, t_revision, t_venale, texte, titre, triCap, usuN, usuU, v, vgOcc, vgRente } = this.renderVals() as any;
+    const { capiVal, domains, hasSubs, idxNew, isPlafond, isRevision, isSpi, majI, majQ, majT, on, pieces, qi, qq, qt, quartNew, r, subs, t_conge, t_construction, t_partage, t_perte, t_plafond, t_revision, t_venale, texte, titre, triCap, usuN, usuU, v, vgOcc, vgRente } = this.renderVals() as any;
     return (
 <div className="font-sans text-text" style={{ fontSize: 16, lineHeight: 1.6 }}>
 <section ref={(n) => { this.haut = n; }} style={{"scrollMarginTop": "110px", "maxWidth": "1140px", "margin": "0 auto", "padding": "28px 24px 48px"}}>
@@ -319,12 +319,100 @@ export class OutilsPage extends Component<object, any> {
 {"Dernier loyer annuel fixé par le contrat ou le juge (€)"}
 <input type={"text"} inputMode={"decimal"} value={v.qr ?? ""} onChange={on.qr} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}} />
 </label>
+<label style={{"flex": "1 1 100%", "fontSize": "13px"}}>
+{"Indice du bail"}
+<select value={v.xq ?? ""} onChange={on.xq} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}}>
+<option value={"ILC"}>
+{"ILC (loyers commerciaux)"}
+</option>
+<option value={"ILAT"}>
+{"ILAT (activités tertiaires)"}
+</option>
+<option value={"ICC"}>
+{"ICC (coût de la construction)"}
+</option>
+</select>
+<span style={{"display": "block", "marginTop": "4px", "color": "#6B6B66"}}>
+{majQ}
+</span>
+</label>
+<label style={{"flex": "1 1 220px", "fontSize": "13px"}}>
+{"Trimestre de la dernière fixation"}
+<select value={v.sq0 ?? ""} onChange={on.sq0} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}}>
+<option value={""}>
+{"Saisie manuelle"}
+</option>
+{(qq || []).map((o: any, i391: number) => (<Fragment key={i391}>
+<option value={o.k ?? ""}>
+{o.l}
+</option>
+</Fragment>))}
+</select>
+</label>
+<label style={{"flex": "1 1 220px", "fontSize": "13px"}}>
+{"Trimestre de la dernière indexation"}
+<select value={v.sq1 ?? ""} onChange={on.sq1} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}}>
+<option value={""}>
+{"Saisie manuelle"}
+</option>
+{(qq || []).map((o: any, i404: number) => (<Fragment key={i404}>
+<option value={o.k ?? ""}>
+{o.l}
+</option>
+</Fragment>))}
+</select>
+</label>
 <label style={{"flex": "1 1 180px", "fontSize": "13px"}}>
-{"Loyer annuel résultant de l’indexation (€)"}
+{"Indice à cette fixation"}
+<input type={"text"} inputMode={"decimal"} value={v.q0 ?? ""} onChange={on.q0} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}} />
+</label>
+<label style={{"flex": "1 1 180px", "fontSize": "13px"}}>
+{"Indice de la dernière indexation"}
+<input type={"text"} inputMode={"decimal"} value={v.q1 ?? ""} onChange={on.q1} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}} />
+</label>
+<label style={{"flex": "1 1 100%", "fontSize": "13px"}}>
+{"Preneur PME et indice ILC ? (plafonnement 3,5 %, 2022-2024)"}
+<span style={{"display": "block", "color": "#6B6B66"}}>
+{"PME : moins de 250 salariés et chiffre d’affaires annuel d’au plus 50 M€ ou total de bilan d’au plus 43 M€, sans contrôle ni détention substantielle par une autre entreprise."}
+</span>
+<select value={v.qpme ?? ""} onChange={on.qpme} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}}>
+<option value={""}>
+{"Non"}
+</option>
+<option value={"oui"}>
+{"Oui"}
+</option>
+</select>
+</label>
+<label style={{"flex": "1 1 180px", "fontSize": "13px"}}>
+{"Loyer indexé réellement facturé, s’il diffère (€)"}
 <input type={"text"} inputMode={"decimal"} value={v.qa ?? ""} onChange={on.qa} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}} />
+</label>
+<label style={{"flex": "1 1 180px", "fontSize": "13px"}}>
+{"Valeur locative annuelle, si connue (€)"}
+<input type={"text"} inputMode={"decimal"} value={v.qv ?? ""} onChange={on.qv} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}} />
+</label>
+<label style={{"flex": "1 1 100%", "fontSize": "13px"}}>
+{"Bail conclu ou renouvelé depuis le 1er septembre 2014 ?"}
+<select value={v.q14 ?? ""} onChange={on.q14} style={{"display": "block", "width": "100%", "boxSizing": "border-box", "minHeight": "44px", "padding": "0 10px", "border": "1px solid #0D1B2A", "background": "#FFFFFF", "fontFamily": "inherit", "fontSize": "15px"}}>
+<option value={""}>
+{"Oui"}
+</option>
+<option value={"non"}>
+{"Non"}
+</option>
+</select>
 </label>
 </div>
 <div style={{"marginTop": "12px"}}>
+<div style={{"padding": "14px 16px", "marginBottom": "4px", "background": "#F8F6F1", "borderLeft": "3px solid #C4A82F"}}>
+<div style={{"fontSize": "13px", "color": "#6B6B66"}}>
+{"Loyer annuel résultant de l’indexation"}
+</div>
+<div style={{"fontSize": "24px", "fontWeight": "600", "color": "#0D1B2A"}}>
+{quartNew}
+</div>
+</div>
 {(r.quart || []).map((l: any, i287: number) => (<Fragment key={i287}>
 <div style={{"padding": "7px 0", "borderBottom": "1px solid #E8E6E1"}}>
 <strong>
@@ -336,7 +424,7 @@ export class OutilsPage extends Component<object, any> {
 </Fragment>))}
 </div>
 <p style={{"margin": "10px 0 0", "fontSize": "13px", "color": "#6B6B66"}}>
-{"Calcul arithmétique au sens de l’art. L. 145-39, à comparer à loyers de même nature (hors taxes, hors charges). Il suppose une clause d’échelle mobile ; les avenants et paliers peuvent modifier la référence."}
+{"Calcul arithmétique au sens de l’art. L. 145-39. Partez du dernier loyer fixé par le contrat ou le juge et de son indice, puis choisissez l’indice de la dernière indexation. Si vous indiquez le loyer facturé, il remplace le loyer calculé. Les paliers de 10 % sont calculés sur le loyer payé l’année précédente, ici supposé égal au loyer indexé. À comparer à loyers de même nature (hors taxes, hors charges). Il suppose une clause d’échelle mobile ; les avenants et paliers peuvent modifier la référence."}
 </p>
 </div>
 </div>
@@ -1208,7 +1296,7 @@ export class OutilsPage extends Component<object, any> {
     const SER = { ILC: ILC, ILAT: ILAT, ICC: ICC };
     const frv = (x) => String(x).replace('.', ',');
     const quarters = (name) => Object.keys(SER[name]).sort().reverse().map((q) => ({ k: q, l: 'T' + q.slice(5) + ' ' + q.slice(0, 4) + ' : ' + frv(SER[name][q]) }));
-    const xi = v.xi || 'ILC', xt = v.xt || 'ILC';
+    const xi = v.xi || 'ILC', xt = v.xt || 'ILC', xq = v.xq || 'ILC';
     const last = (name) => quarters(name)[0].l;
     const il = n('il'), ib = n('ib'), ic = n('ic');
     const odd = (a, b) => b / a > 3 || b / a < 1 / 3;
@@ -1254,12 +1342,31 @@ export class OutilsPage extends Component<object, any> {
       }
     }
 
-    const qr = n('qr'), qa = n('qa');
-    if (bad('qr', 'qa')) r.quart = err;
+    const qr = n('qr'), qm = n('qa'), q0 = n('q0'), q1 = n('q1'), qv = n('qv');
+    let quartNew = '—', qa = qm, qcp = null;
+    if (qm === null && qr && q0 && q1 && !bad('qa') && !odd(q0, q1)) {
+      qcp = v.qpme === 'oui' ? pmeCap(q0, q1) : { f: 1, hit: [] };
+      if (!qcp.err) qa = Math.round(qr * q1 / q0 * qcp.f * 100 + 1e-7) / 100;
+    }
+    if (bad('qr', 'qa', 'q0', 'q1', 'qv')) r.quart = err;
     else if (qr === 0) r.quart = ask('le loyer de référence doit être supérieur à zéro.');
+    else if (qm === null && (q0 === 0 || q1 === 0)) r.quart = ask('les indices doivent être supérieurs à zéro.');
+    else if (qm === null && q0 && q1 && odd(q0, q1)) r.quart = [L('Indices à vérifier :', 'l’écart entre les deux est anormal.')];
+    else if (qcp && qcp.err) r.quart = [L('À vérifier :', qcp.err)];
     else if (qr && qa !== null) {
+      quartNew = eu(qa);
       const diff = qa - qr, p = diff / qr * 100, over = Math.abs(diff) * 4 > qr + 1e-7;
-      r.quart = [L('Variation :', (p > 0 ? '+' : p < 0 ? '−' : '') + nb(Math.abs(p), 4) + ' %, soit ' + eu(Math.abs(diff))), L(over ? 'Seuil arithmétique franchi :' : 'Seuil non franchi :', over ? 'le loyer serait fixé à la valeur locative, qui peut être supérieure ou inférieure au loyer payé, la hausse restant en principe limitée à 10 % par an pour les baux conclus ou renouvelés depuis le 1er septembre 2014 ; à apprécier avec votre avocat avant toute demande.' : 'il faut un loyer supérieur à ' + nb(qr * 1.25, 4) + ' € ou inférieur à ' + nb(qr * 0.75, 4) + ' €.')];
+      r.quart = [L('Variation :', (p > 0 ? '+' : p < 0 ? '−' : '') + nb(Math.abs(p), 4) + ' %, soit ' + eu(Math.abs(diff))), L(over ? 'Seuil arithmétique franchi :' : 'Seuil non franchi :', over ? 'la révision peut être demandée et le loyer serait fixé à la valeur locative, qui peut être supérieure ou inférieure au loyer payé ; à apprécier avec votre avocat avant toute demande.' : 'il faut un loyer supérieur à ' + nb(qr * 1.25, 4) + ' € ou inférieur à ' + nb(qr * 0.75, 4) + ' €.')];
+      if (over && qv) {
+        const lisse = v.q14 !== 'non';
+        if (qv > qa && lisse && qv > qa * 1.1 + 0.005) {
+          let an = 1, x = qa * 1.1;
+          while (x < qv - 0.005 && an < 200) { x *= 1.1; an++; }
+          r.quart.push(L('Loyer révisé :', eu(qv) + ' par paliers : au plus ' + eu(qa * 1.1) + ' la première année, puis 10 % de plus chaque année ; valeur locative atteinte la ' + an + 'e année.'));
+        } else r.quart.push(L('Loyer révisé :', eu(qv) + (qv < qa ? ', soit une baisse de ' + eu(qa - qv) + '.' : qv > qa ? ', soit une hausse de ' + eu(qv - qa) + (lisse ? ', dans la limite de 10 % par an.' : ', sans palier : la limite de 10 % vise les baux conclus ou renouvelés depuis le 1er septembre 2014.') : ', égal au loyer indexé.')));
+      } else if (over) r.quart.push(L('Pour aller plus loin :', 'indiquez la valeur locative pour connaître le loyer révisé.'));
+      if (qcp && v.qpme === 'oui') r.quart.push(L('Plafonnement PME :', qcp.hit.length ? 'appliqué (' + qcp.hit.join(', ') + ').' : 'sans effet entre ces deux indices.'));
+      if (qcp && v.qpme !== 'oui' && !over) r.quart.push(L('Indice à surveiller :', 'le quart serait dépassé au-dessus de ' + nb(q0 * 1.25, 2) + ' ou au-dessous de ' + nb(q0 * 0.75, 2) + '.'));
     }
 
     const cl = n('cl'), cc = n('cc') || 0, ct = n('ct'), cd = n('cd') || 0;
@@ -1407,20 +1514,20 @@ const LX = { F: [100000, 99620, 99593, 99577, 99566, 99556, 99547, 99539, 99532,
     r.perte = [L('Preuves à réunir :', cs[0]), L('Point d’attention :', cs[1])];
 
     const on = {};
-    ['bd','bn','su','il','ib','ic','tf','t0','t1','tc','tl','qr','qa','cl','cc','ct','cd','ed','en','pv','pd','uv','ut','ua','un','pc','ipme','tpme','cm','cn','cv','cw','vgr','vgd','vgv','vga1','vgs1','vga2','vgs2','vgo','vgl','vgt','vgb'].concat([1,2,3,4,5].flatMap((i) => ['sl' + i, 'ss' + i, 'sc' + i]), [1,2,3,4].flatMap((i) => ['pn' + i, 'pq' + i, 'pa' + i])).forEach((k) => { on[k] = (e) => { const x = e.target.value; this.setState((o) => { const w = Object.assign({}, o.v, { [k]: x }); const linked = { ib: 'sib', ic: 'sic', t0: 'st0', t1: 'st1' }[k]; if (linked) w[linked] = ''; return { v: w }; }); }; });
+    ['bd','bn','su','il','ib','ic','tf','t0','t1','tc','tl','qr','qa','q0','q1','qpme','qv','q14','cl','cc','ct','cd','ed','en','pv','pd','uv','ut','ua','un','pc','ipme','tpme','cm','cn','cv','cw','vgr','vgd','vgv','vga1','vgs1','vga2','vgs2','vgo','vgl','vgt','vgb'].concat([1,2,3,4,5].flatMap((i) => ['sl' + i, 'ss' + i, 'sc' + i]), [1,2,3,4].flatMap((i) => ['pn' + i, 'pq' + i, 'pa' + i])).forEach((k) => { on[k] = (e) => { const x = e.target.value; this.setState((o) => { const w = Object.assign({}, o.v, { [k]: x }); const linked = { ib: 'sib', ic: 'sic', t0: 'st0', t1: 'st1', q0: 'sq0', q1: 'sq1' }[k]; if (linked) w[linked] = ''; return { v: w }; }); }; });
     const pick = (sel, field, typ) => (e) => { const q = e.target.value; this.setState((o) => { const name = o.v[typ] || 'ILC'; return { v: Object.assign({}, o.v, { [sel]: q, [field]: q ? String(SER[name][q]).replace('.', ',') : '' }) }; }); };
-    on.sib = pick('sib', 'ib', 'xi'); on.sic = pick('sic', 'ic', 'xi'); on.st0 = pick('st0', 't0', 'xt'); on.st1 = pick('st1', 't1', 'xt');
+    on.sib = pick('sib', 'ib', 'xi'); on.sic = pick('sic', 'ic', 'xi'); on.st0 = pick('st0', 't0', 'xt'); on.st1 = pick('st1', 't1', 'xt'); on.sq0 = pick('sq0', 'q0', 'xq'); on.sq1 = pick('sq1', 'q1', 'xq');
     const retype = (typ, a, b, fa, fb) => (e) => { const name = e.target.value; this.setState((o) => { const w = Object.assign({}, o.v, { [typ]: name }); [[a, fa], [b, fb]].forEach(([sel, field]) => { const x = w[sel] ? SER[name][w[sel]] : undefined; w[field] = x === undefined ? '' : String(x).replace('.', ','); }); return { v: w }; }); };
-    on.xi = retype('xi', 'sib', 'sic', 'ib', 'ic'); on.xt = retype('xt', 'st0', 'st1', 't0', 't1');
+    on.xi = retype('xi', 'sib', 'sic', 'ib', 'ic'); on.xt = retype('xt', 'st0', 'st1', 't0', 't1'); on.xq = retype('xq', 'sq0', 'sq1', 'q0', 'q1');
     const vals = {
-      qi: quarters(xi), qt: quarters(xt), majI: 'Dernier ' + xi + ' disponible : ' + last(xi) + ' (relevé INSEE du ' + IDX_MAJ + ')', majT: 'Dernier ' + xt + ' disponible : ' + last(xt) + ' (relevé INSEE du ' + IDX_MAJ + ')', domains: domains.map((x) => btn(x[1], st.d === x[0], () => this.setState({ d: x[0], s: x[2] }), false)),
+      qi: quarters(xi), qt: quarters(xt), qq: quarters(xq), majQ: 'Dernier ' + xq + ' disponible : ' + last(xq) + ' (relevé INSEE du ' + IDX_MAJ + ')', majI: 'Dernier ' + xi + ' disponible : ' + last(xi) + ' (relevé INSEE du ' + IDX_MAJ + ')', majT: 'Dernier ' + xt + ' disponible : ' + last(xt) + ' (relevé INSEE du ' + IDX_MAJ + ')', domains: domains.map((x) => btn(x[1], st.d === x[0], () => this.setState({ d: x[0], s: x[2] }), false)),
       subs: ['bail', 'revision', 'conge'].map((k) => btn(data[k].label, st.s === k, () => this.setState({ s: k }), true)),
       hasSubs: st.d === 'baux', titre: c.label, texte: c.texte, pieces: c.pieces.map((n) => ({ nom: n })),
-      idxNew, triCap, capiVal, usuU, usuN, vgOcc, vgRente, isPlafond: c.extra === 'plafond', isRevision: c.extra === 'revision', isSpi: c.extra === 'spi'
+      idxNew, triCap, quartNew, capiVal, usuU, usuN, vgOcc, vgRente, isPlafond: c.extra === 'plafond', isRevision: c.extra === 'revision', isSpi: c.extra === 'spi'
     };
     ['plafond', 'revision', 'conge', 'venale', 'construction', 'partage', 'perte'].forEach((k) => { vals['t_' + k] = c.extra === k; });
     vals.r = r; vals.on = on;
-    vals.v = Object.assign({ bn: '9', ut: 'viager', pc: 'eau', xi: 'ILC', xt: 'ILC' }, st.v);
+    vals.v = Object.assign({ bn: '9', ut: 'viager', pc: 'eau', xi: 'ILC', xt: 'ILC', xq: 'ILC' }, st.v);
     return vals;
   }
 }
