@@ -29,9 +29,9 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
   },
   "valeurs-locatives": {
     seoTitle:
-      "Valeur locative et baux commerciaux — Marseille",
+      "Valeur locative et baux commerciaux — Marseille et France",
     seoDescription:
-      "Valeur locative de renouvellement, déplafonnement, révision triennale : expertise amiable et judiciaire par un expert près la Cour d'appel d'Aix-en-Provence.",
+      "Valeur locative de renouvellement, déplafonnement, révision triennale : expertise amiable et judiciaire par un expert près la Cour d'appel d'Aix-en-Provence. Marseille, Aix et toute la France.",
     sections: [
       {
         heading: "La valeur locative au sens de l'article L. 145-33 du Code de commerce",
@@ -63,9 +63,9 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
   },
 
   "indemnite-eviction": {
-    seoTitle: "Indemnité d'éviction commerciale — Marseille, Aix",
+    seoTitle: "Indemnité d'éviction commerciale — Marseille, Aix, France",
     seoDescription:
-      "Indemnité d'éviction (art. L. 145-14 C. com.) et indemnité d'occupation : valeur du fonds, droit au bail, indemnités accessoires. Marseille, Aix-en-Provence.",
+      "Indemnité d'éviction (art. L. 145-14 C. com.) et indemnité d'occupation : valeur du fonds, droit au bail, indemnités accessoires. Marseille, Aix-en-Provence et toute la France.",
     sections: [
       {
         heading: "Le principe posé par l'article L. 145-14 du Code de commerce",
@@ -93,7 +93,7 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
     seoTitle:
       "Évaluation de titres de sociétés immobilières, SCI, holding",
     seoDescription:
-      "Évaluation de titres de sociétés à prépondérance immobilière (SCI, sociétés commerciales, holdings) : actif net réévalué, rentabilité, décotes. Expert près la Cour d'appel d'Aix.",
+      "Évaluation de titres de sociétés à prépondérance immobilière (SCI, sociétés commerciales, holdings) : actif net réévalué, rentabilité, décotes. Expert près la Cour d'appel d'Aix, missions dans toute la France.",
     sections: [
       {
         heading: "Une compétence distincte de l'évaluation de l'immeuble",

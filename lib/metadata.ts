@@ -95,6 +95,7 @@ export function jsonLdProfessionalService() {
         ],
         areaServed: [
           { "@type": "AdministrativeArea", name: "Provence-Alpes-Côte d'Azur" },
+          { "@type": "Country", name: "France" },
           { "@type": "City", name: "Marseille" },
           { "@type": "City", name: "Aix-en-Provence" },
           { "@type": "City", name: "Aubagne" },

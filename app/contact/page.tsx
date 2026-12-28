@@ -72,7 +72,7 @@ export default function ContactPage() {
                   <MapIcon className="mt-0.5 h-5 w-5 shrink-0 text-gold-dark" aria-hidden />
                   <span>
                     <span className="block font-medium text-navy">Zone d&apos;intervention</span>
-                    <span className="block">Bouches-du-Rhône, Var, Vaucluse, Gard, Alpes-de-Haute-Provence</span>
+                    <span className="block">Région Provence-Alpes-Côte d&apos;Azur ; France entière selon la nature de la mission</span>
                   </span>
                 </li>
               </ul>

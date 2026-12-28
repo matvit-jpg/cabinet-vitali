@@ -33,8 +33,8 @@ export function DecideursLogo() {
               à titre amiable.
             </p>
             <p>
-              Le cabinet intervient principalement en région
-              Provence-Alpes-Côte d&apos;Azur.
+              Le cabinet est établi à Marseille et intervient en région
+              Provence-Alpes-Côte d&apos;Azur et, selon la nature de la mission, sur l&apos;ensemble du territoire national.
             </p>
           </div>
         </div>

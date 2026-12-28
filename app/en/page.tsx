@@ -58,7 +58,7 @@ export default function EnglishHomePage() {
           <dl className="self-center border-t border-gold/60">
             {[
               { k: "2017", v: "Registered with the Aix-en-Provence Court of Appeal since" },
-              { k: "5", v: "Departments covered: Bouches-du-Rhône and its neighbours" },
+              { k: "FR", v: "Based in Provence, nationwide depending on the assignment" },
               { k: "EN·FR", v: "Working languages" },
             ].map((f) => (
               <div key={f.k} className="flex items-center gap-4 border-b border-ivory/15 py-5">
@@ -178,6 +178,10 @@ export default function EnglishHomePage() {
                     {d}
                   </li>
                 ))}
+                <li className="flex items-center gap-3">
+                  <span className="rounded-sm border border-gold-dark/60 px-1.5 py-0.5 font-sans text-xs font-semibold text-gold-dark">FR</span>
+                  Nationwide for commercial leases, eviction compensation, property companies, institutional assets and arbitration
+                </li>
               </ul>
             </StaggerItem>
           </StaggerList>

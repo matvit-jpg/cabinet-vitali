@@ -122,7 +122,7 @@ export const faqBySlug: Record<string, FaqItem[]> = {
     {
       question: "Où le cabinet intervient-il ?",
       answer:
-        "Le cabinet Vitali, établi à Marseille et Aubagne, intervient principalement en Provence-Alpes-Côte d'Azur, notamment à Aix-en-Provence. Serge Vitali est expert près la Cour d'appel d'Aix-en-Provence et inscrit au tableau des experts de la Cour administrative d'appel de Marseille.",
+        "Le cabinet Vitali, établi à Marseille et Aubagne, intervient en Provence-Alpes-Côte d'Azur, notamment à Aix-en-Provence, et, selon la nature de la mission, sur l'ensemble du territoire national : baux commerciaux et indemnités d'éviction, sociétés à prépondérance immobilière, actifs d'investisseurs institutionnels, arbitrage. Les missions portant sur des biens résidentiels restent régionales. Serge Vitali est expert près la Cour d'appel d'Aix-en-Provence et inscrit au tableau des experts de la Cour administrative d'appel de Marseille.",
     },
   ],
   "parts-de-societes": [
