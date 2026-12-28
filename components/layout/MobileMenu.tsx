@@ -87,6 +87,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
             </div>
 
             <Link href="/publications" onClick={onClose} className="font-display text-3xl tracking-tight text-ivory hover:text-gold">Publications</Link>
+            <Link href="/outils" onClick={onClose} className="font-display text-3xl tracking-tight text-ivory hover:text-gold">Outils</Link>
             <div onClick={onClose}><LangSwitch dark /></div>
           </nav>
           )}

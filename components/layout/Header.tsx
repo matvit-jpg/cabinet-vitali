@@ -25,6 +25,7 @@ const links = [
     ],
   },
   { href: "/publications", label: "Publications" },
+  { href: "/outils", label: "Outils" },
 ];
 
 const linksEn: { href: string; label: string; dropdown?: undefined }[] = [
@@ -72,7 +73,7 @@ export function Header() {
                 alt={SITE.cabinetFull}
                 width={260}
                 height={117}
-                className={`h-auto object-contain transition-[width] duration-300 ${scrolled ? "w-[180px]" : "w-[210px] xl:w-[250px]"}`}
+                className={`h-auto object-contain transition-[width] duration-300 ${scrolled ? "w-[150px] xl:w-[180px]" : "w-[170px] xl:w-[230px] 2xl:w-[250px]"}`}
                 priority
               />
             </Link>
@@ -89,13 +90,13 @@ export function Header() {
           </div>
 
           {/* Centre — Navigation desktop uniquement */}
-          <nav className="hidden items-center justify-center justify-self-center gap-7 whitespace-nowrap border border-gold/60 px-8 py-2.5 lg:flex xl:gap-12 xl:px-28" aria-label="Navigation principale">
+          <nav className="hidden items-center justify-center justify-self-center gap-5 whitespace-nowrap border border-gold/60 px-5 py-2.5 lg:flex xl:gap-7 xl:px-8 2xl:gap-10 2xl:px-16" aria-label="Navigation principale">
             {navLinks.map((l) => {
               if (l.dropdown) {
                 const isActive = l.dropdown.some(d => pathname.startsWith(d.href));
                 return (
                   <div key="expertises" className="relative" onMouseEnter={() => setDropdownOpen(true)} onMouseLeave={() => setDropdownOpen(false)}>
-                    <button className={`group relative flex items-center gap-1.5 whitespace-nowrap font-sans text-lg font-medium xl:text-xl transition hover:text-gold ${isActive ? "text-gold" : "text-navy"}`}>
+                    <button className={`group relative flex items-center gap-1.5 whitespace-nowrap font-sans text-base font-medium xl:text-lg 2xl:text-xl transition hover:text-gold ${isActive ? "text-gold" : "text-navy"}`}>
                       {l.label}
                       <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${dropdownOpen ? "rotate-180" : ""}`} />
                       <span className={`absolute -bottom-1 left-0 h-0.5 w-full origin-left bg-gold transition-transform duration-300 ${isActive ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} aria-hidden />
@@ -122,7 +123,7 @@ export function Header() {
               }
               const active = l.href === "/" || l.href === "/en" ? pathname === l.href : pathname.startsWith(l.href);
               return (
-                <Link key={l.href} href={l.href} className={`group relative inline-flex items-center gap-2 whitespace-nowrap font-sans text-lg font-medium xl:text-xl transition hover:text-gold ${active ? "text-gold" : "text-navy"}`}>
+                <Link key={l.href} href={l.href} className={`group relative inline-flex items-center gap-2 whitespace-nowrap font-sans text-base font-medium xl:text-lg 2xl:text-xl transition hover:text-gold ${active ? "text-gold" : "text-navy"}`}>
                   {l.label}
                   <span className={`absolute -bottom-1 left-0 h-0.5 w-full origin-left bg-gold transition-transform duration-300 ${active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} aria-hidden />
                 </Link>
