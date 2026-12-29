@@ -30,10 +30,10 @@ export function CredentialsStrip() {
             >
               {i.url ? (
                 <a href={i.url} target="_blank" rel="noopener noreferrer" aria-label={i.full ?? i.name} className="block h-full w-full">
-                  <Image src={i.logo} alt={i.full ?? i.name} fill sizes="144px" className="object-contain p-2 max-md:grayscale" />
+                  <Image src={i.logo} alt={i.full ?? i.name} fill sizes="144px" className="object-contain p-2" />
                 </a>
               ) : (
-                <Image src={i.logo} alt={i.full ?? i.name} fill sizes="144px" className="object-contain p-2 max-md:grayscale" />
+                <Image src={i.logo} alt={i.full ?? i.name} fill sizes="144px" className="object-contain p-2" />
               )}
             </li>
           ))}

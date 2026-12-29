@@ -40,8 +40,9 @@ export function ExpertiseGrid() {
           <Button href="/expertises" variant="secondary">
             Voir toutes nos expertises
           </Button>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
+          <div className="flex flex-col items-center gap-3">
             <span className="font-display text-lg font-semibold text-navy">Présentation du cabinet</span>
+            <div className="flex items-center justify-center gap-3">
             <a href="/presentation-cabinet-vitali.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-sm px-6 py-3 font-sans text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold disabled:pointer-events-none disabled:opacity-50 border border-navy bg-transparent text-navy hover:bg-navy hover:text-ivory">
               <Eye className="h-4 w-4" aria-hidden />
               Consulter
@@ -50,6 +51,7 @@ export function ExpertiseGrid() {
               <Download className="h-4 w-4" aria-hidden />
               Télécharger
             </a>
+            </div>
           </div>
         </div>
       </div>
