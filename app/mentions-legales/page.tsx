@@ -30,7 +30,7 @@ export default function MentionsLegalesPage() {
           </p>
           <p className="mt-4">
             <strong className="font-medium text-navy">Contact :</strong>{" "}
-            {SITE.email} — {SITE.phone}.
+            {SITE.email} — {SITE.phoneFr}.
           </p>
           <p className="mt-4">
             <strong className="font-medium text-navy">Hébergement :</strong>{" "}

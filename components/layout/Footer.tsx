@@ -100,7 +100,7 @@ export function Footer() {
             <span className="block">13400 Aubagne</span>
             <span className="block">France</span>
             <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="mt-2 block hover:text-gold">
-              {SITE.phone}
+              {en ? SITE.phone : SITE.phoneFr}
             </a>
             <a href={`mailto:${SITE.email}`} className="mt-1 block hover:text-gold">
               {SITE.email.split("@")[0]}@<wbr />{SITE.email.split("@")[1]}

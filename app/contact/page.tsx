@@ -55,7 +55,7 @@ export default function ContactPage() {
                     href={`tel:${SITE.phone.replace(/\s/g, "")}`}
                     className="hover:text-gold"
                   >
-                    {SITE.phone}
+                    {SITE.phoneFr}
                   </a>
                 </li>
                 <li className="flex items-center gap-3">
