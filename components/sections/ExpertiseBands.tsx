@@ -1,19 +1,27 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-const bands = [
+const bandsFr = [
   { title: "Valeur locative et baux commerciaux", href: "/expertises/valeurs-locatives" },
   { title: "Indemnité d'éviction", href: "/expertises/indemnite-eviction" },
   { title: "Évaluation immobilière", href: "/expertises/evaluation-immobiliere" },
   { title: "Expertises judiciaires", href: "/expertise-judiciaire", gold: true },
 ];
 
-export function ExpertiseBands() {
+const bandsEn = [
+  { title: "Rental value and commercial leases", href: "/en/expertise" },
+  { title: "Eviction compensation", href: "/en/expertise" },
+  { title: "Market value", href: "/en/expertise" },
+  { title: "Court appointments", href: "/en/expertise", gold: true },
+];
+
+export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
+  const bands = lang === "en" ? bandsEn : bandsFr;
   return (
-    <section id="expertises" aria-label="Domaines d'expertise" className="scroll-mt-20 bg-[#3a4757]">
+    <section id="expertises" aria-label={lang === "en" ? "Areas of expertise" : "Domaines d'expertise"} className="scroll-mt-20 bg-[#3a4757]">
       <ul className="grid gap-px sm:grid-cols-2 lg:grid-cols-4">
         {bands.map((b) => (
-          <li key={b.href}>
+          <li key={b.title}>
             <Link
               href={b.href}
               className={`group flex h-full flex-col justify-between gap-8 px-6 py-10 transition-colors lg:min-h-[320px] lg:px-8 lg:py-14 ${b.gold ? "bg-gold text-navy hover:bg-gold-light" : "bg-navy text-ivory hover:bg-navy-light"}`}

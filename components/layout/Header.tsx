@@ -45,8 +45,8 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
 
-  // Accueil français, en haut de page : bandeau transparent posé sur la photo
-  const immersive = pathname === "/";
+  // Accueils français et anglais, en haut de page : bandeau transparent posé sur la photo
+  const immersive = pathname === "/" || pathname === "/en";
   const overlay = immersive && !scrolled;
 
   useEffect(() => {
@@ -71,7 +71,7 @@ export function Header() {
             <button type="button" className={`rounded-sm p-2 lg:hidden ${overlay ? "text-ivory hover:bg-white/10" : "text-navy hover:bg-grey-light"}`} onClick={() => setMenuOpen(true)} aria-label="Ouvrir le menu de navigation" aria-expanded={menuOpen}>
               <Menu className="h-6 w-6" />
             </button>
-            <Link href={home} aria-label={`${SITE.cabinetFull} — ${en ? "Home" : "Accueil"}`} className={`hidden lg:block ${en && pathname === home && !scrolled ? "lg:!hidden" : ""}`}>
+            <Link href={home} aria-label={`${SITE.cabinetFull} — ${en ? "Home" : "Accueil"}`} className="hidden lg:block">
               <Image
                 src={overlay ? "/images/logo-ivory.png" : "/images/logo-navy.png"}
                 alt={SITE.cabinetFull}
@@ -81,16 +81,6 @@ export function Header() {
                 priority
               />
             </Link>
-            {en && pathname === home && !scrolled && (
-              <Image
-                src="/images/monogramme-cv.png"
-                alt=""
-                width={440}
-                height={258}
-                aria-hidden
-                className="hidden h-auto w-[84px] lg:block"
-              />
-            )}
           </div>
 
           {/* Centre — Navigation desktop uniquement */}

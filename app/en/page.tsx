@@ -4,6 +4,8 @@ import Link from "next/link";
 import { ArrowRight, Award, FileText, Gift, Home, MapPin, Scale, Store, Users } from "lucide-react";
 import { createMetadata } from "@/lib/metadata";
 import { languageAlternates } from "@/lib/i18n";
+import { Hero } from "@/components/sections/Hero";
+import { ExpertiseBands } from "@/components/sections/ExpertiseBands";
 
 const base = createMetadata({
   title: "Real estate valuation in Marseille and Provence",
@@ -35,40 +37,8 @@ const situations = [
 export default function EnglishHomePage() {
   return (
     <div lang="en">
-      {/* Hero */}
-      <section className="bg-navy text-ivory">
-        <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-16 lg:px-8 lg:py-24">
-          <div>
-            <p className="font-sans text-[11px] font-semibold uppercase tracking-[0.24em] text-gold">Real estate valuation · Marseille &amp; Aubagne</p>
-            <h1 className="mt-5 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-ivory md:text-5xl lg:text-6xl">
-              Valuations by a court-registered expert for international owners of French property
-            </h1>
-            <p className="mt-6 max-w-xl text-left font-sans text-sm font-light leading-relaxed text-ivory/80 md:text-base">
-              Led by Serge Vitali. Reports prepared to European valuation standards, in English or in French.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/en/contact" className="inline-flex items-center rounded-sm bg-gold px-5 py-3 font-sans text-sm font-semibold text-navy transition hover:bg-gold-light">
-                Discuss your matter
-              </Link>
-              <Link href="/en/expertise" className="inline-flex items-center rounded-sm border border-ivory/60 px-5 py-3 font-sans text-sm font-semibold text-ivory transition hover:border-ivory hover:bg-white/10">
-                Our areas of expertise
-              </Link>
-            </div>
-          </div>
-          <dl className="self-center border-t border-gold/60">
-            {[
-              { k: "2017", v: "Registered with the Aix-en-Provence Court of Appeal since" },
-              { k: "FR", v: "Based in Provence, nationwide depending on the assignment" },
-              { k: "EN·FR", v: "Working languages" },
-            ].map((f) => (
-              <div key={f.k} className="flex items-center gap-4 border-b border-ivory/15 py-5">
-                <dt className="w-24 shrink-0 font-display text-4xl font-semibold leading-none text-gold">{f.k}</dt>
-                <dd className="font-sans text-xs leading-snug text-ivory/75">{f.v}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
+      <Hero lang="en" />
+      <ExpertiseBands lang="en" />
 
       {/* About */}
       <section className="bg-white">
