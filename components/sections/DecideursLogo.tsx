@@ -14,13 +14,14 @@ export function DecideursLogo() {
             <p>
               Expert immobilier inscrit près la Cour d&apos;appel d&apos;Aix-en-Provence et la
               Cour administrative d&apos;appel de Marseille, Serge Vitali intervient
-              en matière d&apos;évaluation immobilière, de valeurs locatives,
-              d&apos;indemnités et de préjudices, sur désignation judiciaire comme
-              à titre amiable.
+              en matière d&apos;évaluation immobilière (valeur vénale et valeur locative),
+              de baux commerciaux, d&apos;indemnités et de préjudices, sur désignation
+              judiciaire comme à titre amiable.
             </p>
             <p>
-              Le cabinet est établi à Marseille et intervient en région
-              Provence-Alpes-Côte d&apos;Azur et, selon la nature de la mission, sur l&apos;ensemble du territoire national.
+              Établi à Marseille et à Aubagne, le cabinet intervient à Aix-en-Provence,
+              à Toulon et dans toute la région Provence-Alpes-Côte d&apos;Azur et, selon
+              la nature de la mission, sur l&apos;ensemble du territoire national.
             </p>
           </div>
         </div>
