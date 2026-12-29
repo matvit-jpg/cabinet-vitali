@@ -36,11 +36,11 @@ export function Hero({ lang = "fr" }: { lang?: "fr" | "en" }) {
 
       <div className="hero-rise relative px-4 pb-8 pt-28 lg:px-[4%] lg:pb-12">
         <div className="mx-auto max-w-4xl text-center">
-          <p className="mb-3 text-center font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-light">Serge Vitali</p>
-          <h1 className="text-balance !text-center font-display text-2xl font-medium leading-snug text-ivory md:text-[32px]">
+          <p className="mb-2.5 text-center font-display text-[28px] font-semibold leading-tight tracking-wide text-gold-light md:text-[34px]">Serge VITALI</p>
+          <h1 className="text-balance !text-center font-display text-2xl font-medium leading-snug text-ivory md:text-[29px]">
             {lang === "fr" ? (
               <>
-                Expert près la Cour d&apos;appel <span className="whitespace-nowrap">d&apos;Aix-en-Provence</span> et la Cour administrative d&apos;appel de Marseille
+                Expert près la Cour d&apos;appel <span className="whitespace-nowrap">d&apos;Aix-en-Provence</span>{" "}<br className="hidden md:block" />et la Cour administrative d&apos;appel de Marseille
               </>
             ) : (
               "Court-registered real estate valuer"
