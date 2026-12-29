@@ -1,15 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown, UserPlus } from "lucide-react";
-import { DM_Sans } from "next/font/google";
 import { Button } from "@/components/ui/Button";
-
-// Graisse 700 chargée pour ce seul titre, sans effet sur les autres pages
-const titleFont = DM_Sans({ subsets: ["latin"], weight: ["700"], display: "swap" });
 
 const texts = {
   fr: {
-    title: [],
     intro: null,
     primary: { href: "/contact", label: "Prendre contact" },
     secondary: { href: "/cabinet", label: "Découvrir le cabinet" },
@@ -17,7 +12,6 @@ const texts = {
     more: "Voir les domaines d'expertise",
   },
   en: {
-    title: ["Court-registered", "real estate", "valuer"],
     intro: (
       <>
         Valuations for international owners of French property. Led by Serge Vitali, reports prepared to European valuation standards, in English or in French.
@@ -41,24 +35,20 @@ export function Hero({ lang = "fr" }: { lang?: "fr" | "en" }) {
 
       <div className="hero-rise relative px-4 pb-8 pt-28 lg:px-[4%] lg:pb-12">
         <Image src="/images/logo-ivory.png" alt="Cabinet Vitali Expertises" width={190} height={85} priority className="mb-10 lg:hidden" />
-        {lang === "fr" ? (
-          <>
-            <p className="mb-3 font-sans text-xs font-semibold uppercase tracking-[0.2em] text-gold-light md:text-sm">Serge Vitali</p>
-            <h1 className={`${titleFont.className} max-w-4xl text-left text-[clamp(20px,min(2.4vw,4svh),34px)] font-bold uppercase leading-snug tracking-[0.02em] text-ivory`}>
-              Expert près la Cour d&apos;appel <span className="whitespace-nowrap">d&apos;Aix-en-Provence</span> et la Cour administrative d&apos;appel de Marseille
+        <div className="flex flex-col gap-6 border-t border-ivory/30 pt-6 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
+          <div className="max-w-xl">
+            <p className="mb-2 font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-light">Serge Vitali</p>
+            <h1 className="text-left font-sans text-sm font-normal uppercase leading-relaxed tracking-[0.1em] text-ivory md:text-base">
+              {lang === "fr" ? (
+                <>
+                  Expert près la Cour d&apos;appel <span className="whitespace-nowrap">d&apos;Aix-en-Provence</span> et la Cour administrative d&apos;appel de Marseille
+                </>
+              ) : (
+                "Court-registered real estate valuer"
+              )}
             </h1>
-          </>
-        ) : (
-          <h1 className={`${titleFont.className} text-[clamp(28px,min(7vw,7.5svh),68px)] font-bold uppercase leading-[1] tracking-[-0.02em] text-ivory`}>
-            {t.title[0]}
-            <br />
-            {t.title[1]}
-            <br />
-            <span className="text-gold-light">{t.title[2]}</span>
-          </h1>
-        )}
-        <div className={`mt-8 flex flex-col gap-6 border-t border-ivory/40 pt-6 lg:flex-row lg:items-end ${t.intro ? "lg:justify-between" : "lg:justify-end"}`}>
-          {t.intro ? <p className="max-w-xl text-left font-sans text-base leading-relaxed text-ivory md:text-lg">{t.intro}</p> : null}
+            {t.intro ? <p className="mt-3 text-left font-sans text-sm font-light leading-relaxed text-ivory/80">{t.intro}</p> : null}
+          </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <Button href={t.primary.href} variant="primary">{t.primary.label}</Button>
             <Link href={t.secondary.href} className="inline-flex items-center rounded-sm border border-ivory/60 px-6 py-3 font-sans text-sm font-medium text-ivory transition-colors hover:bg-ivory hover:text-navy">
