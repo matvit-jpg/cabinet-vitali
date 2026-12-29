@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function DecideursLogo() {
   return (
-    <div className="relative overflow-hidden bg-navy py-12 md:py-24">
+    <div className="relative overflow-hidden bg-navy py-12 max-md:bg-ivory md:py-24">
       {/* Photo de fond */}
       <Image
         src="/images/fond-decideurs.jpg"
@@ -21,10 +21,10 @@ export function DecideursLogo() {
       <div className="relative z-10 grid grid-cols-1 gap-8 px-5 md:gap-16 md:px-6 lg:grid-cols-2 lg:px-0 lg:items-center">
         {/* Colonne gauche — texte */}
         <div className="lg:pl-16 xl:pl-24">
-          <h2 className="font-display text-xl font-semibold tracking-tight text-ivory md:text-4xl">
+          <h2 className="font-display text-xl font-semibold tracking-tight text-ivory max-md:text-navy md:text-4xl">
             Expertise et stratégie immobilière
           </h2>
-          <div className="mt-6 space-y-4 font-sans text-sm font-light leading-relaxed text-ivory/80 md:text-base">
+          <div className="mt-6 space-y-4 font-sans text-sm font-light leading-relaxed text-ivory/80 max-md:text-navy/80 md:text-base">
             <p>
               Expert immobilier inscrit près la Cour d&apos;appel d&apos;Aix-en-Provence et la
               Cour administrative d&apos;appel de Marseille, Serge Vitali intervient
@@ -44,7 +44,7 @@ export function DecideursLogo() {
           {/* Ligne décorative dorée */}
           <div className="mb-5 flex w-full items-center gap-4 md:mb-8">
             <div className="h-px flex-1 bg-gold/60" />
-            <span className="font-sans text-xs font-semibold uppercase tracking-widest text-gold">
+            <span className="font-sans text-xs font-semibold uppercase tracking-widest text-gold max-md:text-gold-dark">
               Reconnaissance professionnelle
             </span>
             <div className="h-px flex-1 bg-gold/60" />
@@ -57,7 +57,7 @@ export function DecideursLogo() {
             className="group block w-full max-w-xl"
             aria-label="Classement Décideurs Leaders League — Immobilier, Expertise judiciaire – Commerce, classé chaque année depuis 2021"
           >
-            <div className="relative flex flex-col items-center overflow-hidden rounded-sm border border-gold/40 bg-navy/80 px-5 py-6 text-center md:px-6 md:py-10 shadow-2xl backdrop-blur-sm transition-transform duration-300 group-hover:scale-[1.02] md:px-12">
+            <div className="relative flex flex-col items-center overflow-hidden rounded-sm border border-gold/40 bg-navy/80 max-md:bg-navy px-5 py-6 text-center md:px-6 md:py-10 shadow-2xl backdrop-blur-sm transition-transform duration-300 group-hover:scale-[1.02] md:px-12">
               {/* Filets d'angle dorés */}
               <span className="pointer-events-none absolute hidden md:block left-3 top-3 h-6 w-6 border-l border-t border-gold/70" />
               <span className="pointer-events-none absolute hidden md:block right-3 top-3 h-6 w-6 border-r border-t border-gold/70" />

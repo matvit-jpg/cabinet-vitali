@@ -18,7 +18,7 @@ const bandsEn = [
 export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
   const bands = lang === "en" ? bandsEn : bandsFr;
   return (
-    <section id="expertises" aria-label={lang === "en" ? "Areas of expertise" : "Domaines d'expertise"} className="scroll-mt-20 bg-[#3a4757]">
+    <section id="expertises" aria-label={lang === "en" ? "Areas of expertise" : "Domaines d'expertise"} className="scroll-mt-20 bg-[#3a4757] max-md:bg-grey-light">
       {lang === "fr" && (
         <div className="bg-white px-6 max-md:bg-ivory py-10 lg:px-8 lg:py-14">
           <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl">Domaines d&apos;expertise</h2>
@@ -32,7 +32,7 @@ export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
           <li key={b.title}>
             <Link
               href={b.href}
-              className={`group flex h-full flex-col justify-between gap-8 px-6 py-10 transition-colors lg:min-h-[320px] lg:px-8 lg:py-14 ${b.gold ? "bg-gold text-navy hover:bg-gold-light max-md:bg-navy max-md:text-ivory" : "bg-navy text-ivory hover:bg-navy-light"}`}
+              className={`group flex h-full flex-col justify-between gap-8 px-6 py-10 max-md:gap-4 max-md:py-7 transition-colors lg:min-h-[320px] lg:px-8 lg:py-14 ${b.gold ? "bg-gold text-navy hover:bg-gold-light max-md:bg-ivory max-md:text-navy" : "bg-navy text-ivory hover:bg-navy-light max-md:bg-ivory max-md:text-navy"}`}
             >
               <h3 className="font-display text-3xl font-semibold leading-tight lg:text-4xl">{b.title}</h3>
               <ArrowRight className="h-6 w-6 transition-transform group-hover:translate-x-2 max-md:text-gold" aria-hidden />

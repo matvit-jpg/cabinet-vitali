@@ -29,10 +29,10 @@ export function Hero({ lang = "fr" }: { lang?: "fr" | "en" }) {
   return (
     <section className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden bg-navy">
       <div className="hero-zoom absolute inset-0">
-        <Image src="/images/hero.jpg" alt="" fill priority quality={70} sizes="100vw" className="object-cover object-[center_70%] saturate-[0.75] max-md:grayscale" />
+        <Image src="/images/hero.jpg" alt="" fill priority quality={70} sizes="100vw" className="object-cover object-[center_70%] saturate-[0.75] max-md:grayscale max-md:brightness-110" />
       </div>
-      <div className="absolute inset-0 bg-gradient-to-b from-navy/80 via-navy/40 to-navy/95" aria-hidden />
-      <div className="absolute inset-0 bg-navy/50 md:hidden" aria-hidden />
+      <div className="absolute inset-0 bg-gradient-to-b from-navy/80 via-navy/40 to-navy/95 max-md:from-navy/55 max-md:via-navy/35 max-md:to-navy/90" aria-hidden />
+      <div className="absolute inset-0 bg-[#3d6288] mix-blend-color md:hidden" aria-hidden />
 
       <div className="hero-rise relative px-4 pb-8 pt-28 lg:px-[4%] lg:pb-12">
         <Image src="/images/logo-ivory.png" alt="Cabinet Vitali Expertises" width={190} height={85} priority className="mx-auto mb-10 lg:hidden" />
