@@ -32,10 +32,10 @@ export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
           <li key={b.title}>
             <Link
               href={b.href}
-              className={`group flex h-full flex-col justify-between gap-8 px-6 py-10 max-md:gap-4 max-md:py-7 transition-colors lg:min-h-[320px] lg:px-8 lg:py-14 ${b.gold ? "bg-gold text-navy hover:bg-gold-light max-md:bg-ivory max-md:text-navy" : "bg-navy text-ivory hover:bg-navy-light max-md:bg-ivory max-md:text-navy"}`}
+              className={`group flex h-full flex-col justify-between gap-8 px-6 py-10 max-md:gap-4 max-md:py-7 transition-colors lg:min-h-[320px] lg:px-8 lg:py-14 ${b.gold ? "bg-gold text-navy hover:bg-gold-light" : "bg-navy text-ivory hover:bg-navy-light max-md:bg-ivory max-md:text-navy"}`}
             >
               <h3 className="font-display text-3xl font-semibold leading-tight lg:text-4xl">{b.title}</h3>
-              <ArrowRight className="h-6 w-6 transition-transform group-hover:translate-x-2 max-md:text-gold" aria-hidden />
+              <ArrowRight className={`h-6 w-6 transition-transform group-hover:translate-x-2 ${b.gold ? "" : "max-md:text-gold"}`} aria-hidden />
             </Link>
           </li>
         ))}
