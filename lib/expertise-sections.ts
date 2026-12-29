@@ -25,7 +25,20 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
     seoTitle: "Préjudices immobiliers et perte de valeur — expert",
     seoDescription:
       "Préjudices immobiliers : troubles de voisinage, perte de vue ou d'ensoleillement, travaux publics, désordres, pertes de valeur. Marseille, Aix-en-Provence.",
-    sections: [],
+    sections: [
+      {
+        heading: "Le fondement du préjudice",
+        paragraphs: [
+          "L'article 1253 du Code civil, issu de la loi n° 2024-346 du 15 avril 2024, rend responsable de plein droit celui qui, à l'un des titres qu'il énumère (propriétaire, locataire, maître d'ouvrage notamment), est à l'origine d'un trouble excédant les inconvénients normaux de voisinage. Il réserve le cas de certaines activités antérieures, conformes aux lois et règlements et poursuivies sans aggravation du trouble. Les dommages imputés à des travaux ou à des ouvrages publics relèvent en principe du juge administratif, tandis que les désordres de construction obéissent à leurs régimes propres.",
+        ],
+      },
+      {
+        heading: "L'évaluation de la perte de valeur",
+        paragraphs: [
+          "L'existence du trouble et son imputabilité sont distinctes de son incidence sur la valeur. La perte de valeur vénale s'apprécie par différence entre la valeur du bien sans le trouble et sa valeur compte tenu de celui-ci, à une même date. L'expert examine le caractère durable ou temporaire de l'atteinte, les possibilités d'y remédier et leur coût. La privation de jouissance est, le cas échéant, appréciée à partir de la valeur locative.",
+        ],
+      },
+    ],
   },
   "valeurs-locatives": {
     seoTitle:
@@ -163,6 +176,18 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
         paragraphs: [
           "L'indemnité principale correspond à la valeur vénale du bien, appréciée par comparaison avec des mutations portant sur des biens de même nature et en tenant compte, pour les terrains, de leur qualification au regard des règles d'urbanisme applicables à la date de référence. S'y ajoutent l'indemnité de remploi, destinée à couvrir les frais d'acquisition d'un bien de remplacement, et, selon les cas, les indemnités pour dépréciation du surplus, pour éviction commerciale ou pour frais de déménagement.",
           "Le cabinet intervient aux côtés des expropriés comme des autorités expropriantes, en phase de négociation amiable comme devant le juge de l'expropriation.",
+        ],
+      },
+      {
+        heading: "La date de référence et la qualification des terrains",
+        paragraphs: [
+          "L'usage effectif des biens s'apprécie en principe un an avant l'ouverture de l'enquête publique, sous réserve des régimes particuliers de date de référence. La qualification de terrain à bâtir est subordonnée à des conditions de constructibilité et de desserte définies à l'article L. 322-3 du Code de l'expropriation. L'évaluation tient compte des possibilités légales et effectives de construction (article L. 322-4).",
+        ],
+      },
+      {
+        heading: "L'indemnité de remploi et la procédure",
+        paragraphs: [
+          "L'indemnité de remploi est calculée d'après les frais normalement exposés pour acquérir des biens de même nature (article R. 322-5). Elle n'est pas due lorsque les biens étaient notoirement destinés à la vente, ou mis en vente par le propriétaire dans les six mois précédant la déclaration d'utilité publique. Le juge statuant dans la limite des prétentions des parties (article R. 311-22), le chiffrage présenté dans les mémoires est déterminant.",
         ],
       },
     ],
