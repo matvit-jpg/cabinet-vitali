@@ -57,8 +57,8 @@ export function Hero({ lang = "fr" }: { lang?: "fr" | "en" }) {
             <span className="text-gold-light">{t.title[2]}</span>
           </h1>
         )}
-        <div className="mt-8 flex flex-col gap-6 border-t border-ivory/40 pt-6 lg:flex-row lg:items-end lg:justify-between">
-          {t.intro ? <p className="max-w-xl text-left font-sans text-base leading-relaxed text-ivory md:text-lg">{t.intro}</p> : <span />}
+        <div className={`mt-8 flex flex-col gap-6 border-t border-ivory/40 pt-6 lg:flex-row lg:items-end ${t.intro ? "lg:justify-between" : "lg:justify-end"}`}>
+          {t.intro ? <p className="max-w-xl text-left font-sans text-base leading-relaxed text-ivory md:text-lg">{t.intro}</p> : null}
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <Button href={t.primary.href} variant="primary">{t.primary.label}</Button>
             <Link href={t.secondary.href} className="inline-flex items-center rounded-sm border border-ivory/60 px-6 py-3 font-sans text-sm font-medium text-ivory transition-colors hover:bg-ivory hover:text-navy">
