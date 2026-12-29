@@ -27,7 +27,7 @@ const texts = {
 export function Hero({ lang = "fr" }: { lang?: "fr" | "en" }) {
   const t = texts[lang];
   return (
-    <section className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden bg-navy">
+    <section className="relative flex min-h-[100svh] flex-col justify-end max-md:min-h-[82svh] overflow-hidden bg-navy">
       <div className="hero-zoom absolute inset-0">
         <Image src="/images/hero.jpg" alt="" fill priority quality={70} sizes="100vw" className="object-cover object-[center_70%] saturate-[0.75]" />
       </div>

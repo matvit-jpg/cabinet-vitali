@@ -25,7 +25,7 @@ export function GoogleRating({ lang = "fr", dark = false, className = "" }: { la
         ))}
       </span>
       <span>
-        {en ? GOOGLE_RATING.valueEn : GOOGLE_RATING.value}/5 · {GOOGLE_RATING.count} {en ? "Google reviews" : "avis Google"}
+        {en ? GOOGLE_RATING.valueEn : GOOGLE_RATING.value}/5 · {en ? "Google reviews" : "avis Google"}
       </span>
     </a>
   );
