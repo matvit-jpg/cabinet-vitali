@@ -158,6 +158,7 @@ export default function CabinetPage() {
                 <li>C.18.2 — Valeurs locatives, indemnités d&apos;éviction, fonds de commerce</li>
                 <li>C.18.3 — Droits sociaux à prépondérance immobilière</li>
                 <li>C.18.4 — Préjudices immobiliers</li>
+                <li>C.19.1 — Administration d&apos;immeuble et de copropriété, baux d&apos;habitation, commerciaux, professionnels (Cour administrative d&apos;appel de Marseille uniquement)</li>
               </ul>
             </div>
           </FadeInSection>
