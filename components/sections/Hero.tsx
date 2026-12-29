@@ -13,7 +13,7 @@ export function Hero() {
 
       <div className="hero-rise relative px-4 pb-8 pt-28 lg:px-[4%] lg:pb-12">
         <Image src="/images/logo-ivory.png" alt="Cabinet Vitali Expertises" width={190} height={85} priority className="mb-10 lg:hidden" />
-        <h1 className="font-sans text-[clamp(34px,min(9vw,10svh),94px)] font-bold uppercase leading-[0.92] tracking-[-0.03em] text-ivory">
+        <h1 className="font-sans text-[clamp(28px,min(7vw,7.5svh),68px)] font-bold uppercase leading-[1] tracking-[-0.02em] text-ivory">
           Expert
           <br />
           de justice
