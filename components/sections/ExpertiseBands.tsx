@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 const bandsFr = [
   { title: "Valeur locative et baux commerciaux", href: "/expertises/valeurs-locatives" },
-  { title: "Indemnité d'éviction", href: "/expertises/indemnite-eviction" },
+  { title: "Sociétés à prépondérance immobilière", href: "/expertises/parts-de-societes" },
   { title: "Évaluation immobilière", href: "/expertises/evaluation-immobiliere" },
   { title: "Expertises judiciaires", href: "/expertise-judiciaire" },
 ];
