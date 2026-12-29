@@ -5,14 +5,14 @@ const bandsFr = [
   { title: "Valeur locative et baux commerciaux", href: "/expertises/valeurs-locatives" },
   { title: "Indemnité d'éviction", href: "/expertises/indemnite-eviction" },
   { title: "Évaluation immobilière", href: "/expertises/evaluation-immobiliere" },
-  { title: "Expertises judiciaires", href: "/expertise-judiciaire", gold: true },
+  { title: "Expertises judiciaires", href: "/expertise-judiciaire" },
 ];
 
 const bandsEn = [
   { title: "Rental value and commercial leases", href: "/en/expertise" },
   { title: "Eviction compensation", href: "/en/expertise" },
   { title: "Market value", href: "/en/expertise" },
-  { title: "Court appointments", href: "/en/expertise", gold: true },
+  { title: "Court appointments", href: "/en/expertise" },
 ];
 
 export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
@@ -32,7 +32,7 @@ export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
           <li key={b.title}>
             <Link
               href={b.href}
-              className={`group flex h-full flex-col justify-between gap-8 px-6 py-10 max-md:gap-4 max-md:py-7 transition-colors lg:min-h-[320px] lg:px-8 lg:py-14 ${b.gold ? "bg-gold text-navy hover:bg-gold-light max-md:bg-ivory" : "bg-navy text-ivory hover:bg-navy-light max-md:bg-ivory max-md:text-navy"}`}
+              className="group flex h-full flex-col justify-between gap-8 bg-navy px-6 py-10 text-ivory transition-colors hover:bg-navy-light max-md:gap-4 max-md:bg-ivory max-md:py-7 max-md:text-navy lg:min-h-[320px] lg:px-8 lg:py-14"
             >
               <h3 className="font-display text-3xl font-semibold leading-tight lg:text-4xl">{b.title}</h3>
               <ArrowRight className={`h-6 w-6 transition-transform group-hover:translate-x-2 max-md:text-gold`} aria-hidden />
