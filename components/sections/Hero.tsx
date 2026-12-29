@@ -1,7 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown, UserPlus } from "lucide-react";
+import { DM_Sans } from "next/font/google";
 import { Button } from "@/components/ui/Button";
+
+// Graisse 700 chargée pour ce seul titre, sans effet sur les autres pages
+const titleFont = DM_Sans({ subsets: ["latin"], weight: ["700"], display: "swap" });
 
 export function Hero() {
   return (
@@ -13,7 +17,7 @@ export function Hero() {
 
       <div className="hero-rise relative px-4 pb-8 pt-28 lg:px-[4%] lg:pb-12">
         <Image src="/images/logo-ivory.png" alt="Cabinet Vitali Expertises" width={190} height={85} priority className="mb-10 lg:hidden" />
-        <h1 className="font-sans text-[clamp(28px,min(7vw,7.5svh),68px)] font-bold uppercase leading-[1] tracking-[-0.02em] text-ivory">
+        <h1 className={`${titleFont.className} text-[clamp(28px,min(7vw,7.5svh),68px)] font-bold uppercase leading-[1] tracking-[-0.02em] text-ivory`}>
           Expert
           <br />
           de justice
