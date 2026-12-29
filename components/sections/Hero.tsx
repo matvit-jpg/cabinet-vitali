@@ -34,22 +34,22 @@ export function Hero({ lang = "fr" }: { lang?: "fr" | "en" }) {
       <div className="absolute inset-0 bg-gradient-to-b from-navy/80 via-navy/40 to-navy/95" aria-hidden />
 
       <div className="hero-rise relative px-4 pb-8 pt-28 lg:px-[4%] lg:pb-12">
-        <Image src="/images/logo-ivory.png" alt="Cabinet Vitali Expertises" width={190} height={85} priority className="mb-10 lg:hidden" />
-        <div className="flex flex-col gap-6 border-t border-ivory/30 pt-6 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
-          <div className="max-w-xl">
-            <p className="mb-2 font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-light">Serge Vitali</p>
-            <h1 className="text-left font-sans text-sm font-normal uppercase leading-relaxed tracking-[0.1em] text-ivory md:text-base">
-              {lang === "fr" ? (
-                <>
-                  Expert près la Cour d&apos;appel <span className="whitespace-nowrap">d&apos;Aix-en-Provence</span> et la Cour administrative d&apos;appel de Marseille
-                </>
-              ) : (
-                "Court-registered real estate valuer"
-              )}
-            </h1>
-            {t.intro ? <p className="mt-3 text-left font-sans text-sm font-light leading-relaxed text-ivory/80">{t.intro}</p> : null}
-          </div>
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+        <Image src="/images/logo-ivory.png" alt="Cabinet Vitali Expertises" width={190} height={85} priority className="mx-auto mb-10 lg:hidden" />
+        <div className="mx-auto max-w-4xl text-center">
+          <p className="mb-3 text-center font-sans text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-light">Serge Vitali</p>
+          <h1 className="text-balance !text-center font-display text-2xl font-medium leading-snug text-ivory md:text-[32px]">
+            {lang === "fr" ? (
+              <>
+                Expert près la Cour d&apos;appel <span className="whitespace-nowrap">d&apos;Aix-en-Provence</span> et la Cour administrative d&apos;appel de Marseille
+              </>
+            ) : (
+              "Court-registered real estate valuer"
+            )}
+          </h1>
+          {t.intro ? <p className="mx-auto mt-3 max-w-xl text-center font-sans text-sm font-light leading-relaxed text-ivory/80">{t.intro}</p> : null}
+        </div>
+        <div className="mt-8">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
             <Button href={t.primary.href} variant="primary">{t.primary.label}</Button>
             <Link href={t.secondary.href} className="inline-flex items-center rounded-sm border border-ivory/60 px-6 py-3 font-sans text-sm font-medium text-ivory transition-colors hover:bg-ivory hover:text-navy">
               {t.secondary.label}
