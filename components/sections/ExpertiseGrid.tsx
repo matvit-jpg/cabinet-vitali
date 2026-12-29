@@ -14,7 +14,7 @@ const outilsAccueil = [
 
 export function ExpertiseGrid() {
   return (
-    <SectionWrapper id="expertises" className="bg-white">
+    <SectionWrapper id="expertises" className="bg-white max-md:bg-ivory">
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         <div className="flex flex-col items-start gap-5 rounded-sm bg-navy px-6 py-7 md:flex-row md:items-center md:justify-between md:px-10">
           <div>

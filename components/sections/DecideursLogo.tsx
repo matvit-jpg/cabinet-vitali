@@ -2,18 +2,18 @@ import Image from "next/image";
 
 export function DecideursLogo() {
   return (
-    <div className="relative overflow-hidden py-12 md:py-24">
+    <div className="relative overflow-hidden bg-navy py-12 md:py-24">
       {/* Photo de fond */}
       <Image
         src="/images/fond-decideurs.jpg"
         alt=""
         fill
-        className="object-cover grayscale contrast-110 brightness-110"
+        className="object-cover grayscale contrast-110 brightness-110 max-md:hidden"
       />
       {/* Overlay sombre pour lisibilité */}
-      <div className="absolute inset-0 bg-navy/70" />
+      <div className="absolute inset-0 bg-navy/70 max-md:hidden" />
       <div
-        className="absolute inset-0 mix-blend-soft-light"
+        className="absolute inset-0 mix-blend-soft-light max-md:hidden"
         style={{ background: "linear-gradient(to top, rgba(196,168,47,0.55), rgba(222,203,114,0.35) 60%, rgba(222,203,114,0.25))" }}
         aria-hidden
       />
@@ -70,7 +70,7 @@ export function DecideursLogo() {
                   alt="Décideurs Leaders League"
                   width={304}
                   height={106}
-                  className="h-auto w-32 md:w-56"
+                  className="h-auto w-32 max-md:grayscale md:w-56"
                 />
               </div>
               <p className="mt-3 font-display text-2xl font-semibold text-ivory md:mt-5 md:text-4xl">
