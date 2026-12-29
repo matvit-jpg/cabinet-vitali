@@ -45,6 +45,10 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
 
+  // Accueil français, en haut de page : bandeau transparent posé sur la photo
+  const immersive = pathname === "/";
+  const overlay = immersive && !scrolled;
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
@@ -59,17 +63,17 @@ export function Header() {
 
   return (
     <>
-      <header lang={en ? "en" : undefined} className={`sticky top-0 z-40 border-b transition-colors duration-300 ${scrolled ? "border-grey-light/60 bg-ivory/85 backdrop-blur-md" : "border-transparent bg-ivory/70 backdrop-blur-sm"}`}>
+      <header lang={en ? "en" : undefined} className={`${immersive ? "fixed inset-x-0" : "sticky"} top-0 z-40 border-b transition-colors duration-300 ${overlay ? "border-transparent bg-transparent" : scrolled ? "border-grey-light/60 bg-ivory/85 backdrop-blur-md" : "border-transparent bg-ivory/70 backdrop-blur-sm"}`}>
         <div className="grid grid-cols-3 items-center px-4 py-4 lg:px-6">
 
           {/* Gauche — Hamburger sur mobile, logo sur desktop */}
           <div className="justify-self-start">
-            <button type="button" className="rounded-sm p-2 text-navy hover:bg-grey-light lg:hidden" onClick={() => setMenuOpen(true)} aria-label="Ouvrir le menu de navigation" aria-expanded={menuOpen}>
+            <button type="button" className={`rounded-sm p-2 lg:hidden ${overlay ? "text-ivory hover:bg-white/10" : "text-navy hover:bg-grey-light"}`} onClick={() => setMenuOpen(true)} aria-label="Ouvrir le menu de navigation" aria-expanded={menuOpen}>
               <Menu className="h-6 w-6" />
             </button>
-            <Link href={home} aria-label={`${SITE.cabinetFull} — ${en ? "Home" : "Accueil"}`} className={`hidden lg:block ${pathname === home && !scrolled ? "lg:!hidden" : ""}`}>
+            <Link href={home} aria-label={`${SITE.cabinetFull} — ${en ? "Home" : "Accueil"}`} className={`hidden lg:block ${en && pathname === home && !scrolled ? "lg:!hidden" : ""}`}>
               <Image
-                src="/images/logo-navy.png"
+                src={overlay ? "/images/logo-ivory.png" : "/images/logo-navy.png"}
                 alt={SITE.cabinetFull}
                 width={260}
                 height={117}
@@ -77,7 +81,7 @@ export function Header() {
                 priority
               />
             </Link>
-            {pathname === home && !scrolled && (
+            {en && pathname === home && !scrolled && (
               <Image
                 src="/images/monogramme-cv.png"
                 alt=""
@@ -90,13 +94,13 @@ export function Header() {
           </div>
 
           {/* Centre — Navigation desktop uniquement */}
-          <nav className="hidden items-center justify-center justify-self-center gap-5 whitespace-nowrap border border-gold/60 px-5 py-2.5 lg:flex xl:gap-7 xl:px-8 2xl:gap-10 2xl:px-16" aria-label="Navigation principale">
+          <nav className={`hidden items-center justify-center justify-self-center gap-5 whitespace-nowrap border ${overlay ? "border-ivory/40" : "border-gold/60"} px-5 py-2.5 lg:flex xl:gap-7 xl:px-8 2xl:gap-10 2xl:px-16`} aria-label="Navigation principale">
             {navLinks.map((l) => {
               if (l.dropdown) {
                 const isActive = l.dropdown.some(d => pathname.startsWith(d.href));
                 return (
                   <div key="expertises" className="relative" onMouseEnter={() => setDropdownOpen(true)} onMouseLeave={() => setDropdownOpen(false)}>
-                    <button className={`group relative flex items-center gap-1.5 whitespace-nowrap font-sans text-base font-medium xl:text-lg 2xl:text-xl transition hover:text-gold ${isActive ? "text-gold" : "text-navy"}`}>
+                    <button className={`group relative flex items-center gap-1.5 whitespace-nowrap font-sans text-base font-medium xl:text-lg 2xl:text-xl transition hover:text-gold ${isActive ? "text-gold" : overlay ? "text-ivory" : "text-navy"}`}>
                       {l.label}
                       <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${dropdownOpen ? "rotate-180" : ""}`} />
                       <span className={`absolute -bottom-1 left-0 h-0.5 w-full origin-left bg-gold transition-transform duration-300 ${isActive ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} aria-hidden />
@@ -123,7 +127,7 @@ export function Header() {
               }
               const active = l.href === "/" || l.href === "/en" ? pathname === l.href : pathname.startsWith(l.href);
               return (
-                <Link key={l.href} href={l.href} className={`group relative inline-flex items-center gap-2 whitespace-nowrap font-sans text-base font-medium xl:text-lg 2xl:text-xl transition hover:text-gold ${active ? "text-gold" : "text-navy"}`}>
+                <Link key={l.href} href={l.href} className={`group relative inline-flex items-center gap-2 whitespace-nowrap font-sans text-base font-medium xl:text-lg 2xl:text-xl transition hover:text-gold ${active ? "text-gold" : overlay ? "text-ivory" : "text-navy"}`}>
                   {l.label}
                   <span className={`absolute -bottom-1 left-0 h-0.5 w-full origin-left bg-gold transition-transform duration-300 ${active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} aria-hidden />
                 </Link>
@@ -133,7 +137,7 @@ export function Header() {
 
           {/* Droite — bouton Contact */}
           <div className="flex items-center justify-end gap-3 col-start-3">
-            <LangSwitch />
+            <LangSwitch dark={overlay} />
             <Button href={contactHref} variant="primary" className="lg:hidden !text-[10px] !px-2.5 !py-1.5" aria-label={en ? "Go to the contact page" : "Aller à la page contact"}>
               Contact
             </Button>

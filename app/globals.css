@@ -59,3 +59,11 @@ p, blockquote {
   box-shadow: 0 12px 40px rgba(13, 27, 42, 0.12);
 }
 
+
+/* Accueil immersif : zoom lent de la photo et arrivée du titre */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-zoom { animation: hero-zoom 18s ease-out both; }
+  .hero-rise { animation: hero-rise 1.4s ease-out both; }
+}
+@keyframes hero-zoom { from { transform: scale(1); } to { transform: scale(1.12); } }
+@keyframes hero-rise { from { opacity: 0; transform: translateY(40px); } }

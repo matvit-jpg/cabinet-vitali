@@ -1,6 +1,7 @@
 import { languageAlternates } from "@/lib/i18n";
 import { createMetadata } from "@/lib/metadata";
 import { Hero } from "@/components/sections/Hero";
+import { ExpertiseBands } from "@/components/sections/ExpertiseBands";
 import { CredentialsStrip } from "@/components/sections/CredentialsStrip";
 import { DecideursLogo } from "@/components/sections/DecideursLogo";
 import { ExpertiseGrid } from "@/components/sections/ExpertiseGrid";
@@ -23,7 +24,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-
+      <ExpertiseBands />
       <ExpertiseGrid />
       <CredentialsStrip />
       <DecideursLogo />
