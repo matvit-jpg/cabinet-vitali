@@ -2,15 +2,15 @@ import Image from "next/image";
 
 export function DecideursLogo() {
   return (
-    <div className="relative overflow-hidden bg-navy py-12 max-md:bg-ivory md:py-24">
+    <div className="relative overflow-hidden bg-navy py-12 md:py-24">
 
       <div className="relative z-10 grid grid-cols-1 gap-8 px-5 md:gap-16 md:px-6 lg:grid-cols-2 lg:px-0 lg:items-center">
         {/* Colonne gauche — texte */}
         <div className="lg:pl-16 xl:pl-24">
-          <h2 className="font-display text-xl font-semibold tracking-tight text-ivory max-md:text-navy md:text-4xl">
+          <h2 className="font-display text-xl font-semibold tracking-tight text-ivory md:text-4xl">
             Expertise et stratégie immobilière
           </h2>
-          <div className="mt-6 space-y-4 font-sans text-sm font-light leading-relaxed text-ivory/80 max-md:text-navy/80 md:text-base">
+          <div className="mt-6 space-y-4 font-sans text-sm font-light leading-relaxed text-ivory/80 md:text-base">
             <p>
               Expert immobilier inscrit près la Cour d&apos;appel d&apos;Aix-en-Provence et la
               Cour administrative d&apos;appel de Marseille, Serge Vitali intervient
@@ -30,7 +30,7 @@ export function DecideursLogo() {
           {/* Ligne décorative dorée */}
           <div className="mb-5 flex w-full items-center gap-4 md:mb-8">
             <div className="h-px flex-1 bg-gold/60" />
-            <span className="font-sans text-xs font-semibold uppercase tracking-widest text-gold max-md:text-gold-dark">
+            <span className="font-sans text-xs font-semibold uppercase tracking-widest text-gold">
               Reconnaissance professionnelle
             </span>
             <div className="h-px flex-1 bg-gold/60" />
