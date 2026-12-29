@@ -93,7 +93,7 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
     seoTitle:
       "Évaluation de titres de sociétés immobilières, SCI, holding",
     seoDescription:
-      "Évaluation de parts de SCI et de sociétés à prépondérance immobilière : actif net réévalué, rentabilité, décotes. Expert près la cour d'appel d'Aix.",
+      "Évaluation de parts de SCI et de sociétés à prépondérance immobilière : actif net réévalué, décotes. Expert près la cour d'appel d'Aix, partout en France.",
     sections: [
       {
         heading: "Une compétence distincte de l'évaluation de l'immeuble",
