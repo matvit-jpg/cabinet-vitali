@@ -19,6 +19,14 @@ export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
   const bands = lang === "en" ? bandsEn : bandsFr;
   return (
     <section id="expertises" aria-label={lang === "en" ? "Areas of expertise" : "Domaines d'expertise"} className="scroll-mt-20 bg-[#3a4757]">
+      {lang === "fr" && (
+        <div className="bg-white px-6 py-10 lg:px-8 lg:py-14">
+          <h2 className="font-display text-3xl font-semibold tracking-tight text-navy md:text-4xl">Domaines d&apos;expertise</h2>
+          <p className="mt-3 max-w-2xl font-sans text-sm font-light text-grey-mid md:text-lg">
+            Une pratique structurée autour de l&apos;évaluation immobilière et du cadre judiciaire.
+          </p>
+        </div>
+      )}
       <ul className="grid gap-px sm:grid-cols-2 lg:grid-cols-4">
         {bands.map((b) => (
           <li key={b.title}>
@@ -26,7 +34,7 @@ export function ExpertiseBands({ lang = "fr" }: { lang?: "fr" | "en" }) {
               href={b.href}
               className={`group flex h-full flex-col justify-between gap-8 px-6 py-10 transition-colors lg:min-h-[320px] lg:px-8 lg:py-14 ${b.gold ? "bg-gold text-navy hover:bg-gold-light" : "bg-navy text-ivory hover:bg-navy-light"}`}
             >
-              <h2 className="font-display text-3xl font-semibold leading-tight lg:text-4xl">{b.title}</h2>
+              <h3 className="font-display text-3xl font-semibold leading-tight lg:text-4xl">{b.title}</h3>
               <ArrowRight className="h-6 w-6 transition-transform group-hover:translate-x-2" aria-hidden />
             </Link>
           </li>
