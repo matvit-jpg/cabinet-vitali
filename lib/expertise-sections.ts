@@ -98,7 +98,7 @@ export const expertiseSections: Record<string, ExpertiseSeo> = {
       {
         heading: "Une compétence distincte de l'évaluation de l'immeuble",
         paragraphs: [
-          "La valeur des titres d'une société à prépondérance immobilière, qu'il s'agisse d'une société civile, d'une société commerciale ou d'une holding, ne se confond pas avec celle des immeubles qu'elle détient. Serge Vitali est inscrit dans la rubrique de la nomenclature des experts de justice consacrée aux droits sociaux à prépondérance immobilière, ce qui l'habilite à évaluer les parts elles-mêmes, et non seulement le patrimoine sous-jacent.",
+          "La valeur des titres d'une société à prépondérance immobilière, qu'il s'agisse d'une société civile, d'une société commerciale ou d'une holding, ne se confond pas avec celle des immeubles qu'elle détient. Serge Vitali est inscrit dans la rubrique de la nomenclature des experts de justice consacrée aux droits sociaux à prépondérance immobilière, ce qui l'habilite à évaluer les parts elles-mêmes, et non seulement le patrimoine sous-jacent. Pour l'évaluation de parts de sociétés à prépondérance immobilière, le cabinet intervient sur l'ensemble du territoire national.",
           "Ces évaluations interviennent lors de cessions, de partages, de successions et de donations, de retraits ou d'exclusions d'associés, et, en cas de cession ou de rachat de droits sociaux prévus par la loi ou les statuts, lorsque le prix est fixé à dire d'expert (article 1843-4 du Code civil).",
         ],
       },
