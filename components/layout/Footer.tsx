@@ -50,7 +50,7 @@ export function Footer() {
   const domainItems = en ? domainesEn : domaines;
   return (
     <footer lang={en ? "en" : undefined} className="bg-navy text-ivory">
-      <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 lg:grid-cols-4 lg:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-5 gap-y-8 px-4 py-10 lg:grid-cols-4 lg:gap-12 lg:px-8 lg:py-16">
         <div>
           <p className="font-display text-2xl tracking-tight">{SITE.cabinetFull}</p>
           <p className="mt-2 font-sans text-sm font-light text-ivory/80">
@@ -104,7 +104,7 @@ export function Footer() {
               {SITE.phone}
             </a>
             <a href={`mailto:${SITE.email}`} className="mt-1 block hover:text-gold">
-              {SITE.email}
+              {SITE.email.split("@")[0]}@<wbr />{SITE.email.split("@")[1]}
             </a>
             <a href="/serge-vitali.vcf" download className="mt-3 inline-flex items-center gap-2 hover:text-gold">
               <UserPlus className="h-4 w-4" aria-hidden />
@@ -152,7 +152,7 @@ export function Footer() {
             LinkedIn
           </a>
           <div className="mt-4">
-            <GoogleRating dark lang={en ? "en" : "fr"} />
+            <GoogleRating dark lang={en ? "en" : "fr"} className="flex-wrap" />
           </div>
         </div>
       </div>
